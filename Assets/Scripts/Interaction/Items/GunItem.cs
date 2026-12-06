@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class GunItem : ItemBase
 {
-
+    
     public override void OnActivated() // on Left mouse button pressed  (fire)
     {
         

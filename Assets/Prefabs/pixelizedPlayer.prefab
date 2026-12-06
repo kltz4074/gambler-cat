@@ -330,6 +330,14 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 07b124d2-5514-437c-8597-19a0e2277743
     m_ActionName: 'Items/FlashlightActivate[/Keyboard/f]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 3c5abd58-e463-47f6-a8df-f6fd62ae45f9
+    m_ActionName: 'Object/ExitComputer[/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 9155af74-bfd8-44dc-ac98-569d263dff00
+    m_ActionName: 'BackOS/MouseClick[/Mouse/leftButton]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Gameplay
@@ -401,6 +409,7 @@ MonoBehaviour:
   canSprint: 1
   canCrouch: 1
   canJump: 1
+  canLook: 1
   moveSpeed: 5
   sprintSpeed: 8
   crouchSpeed: 2.5
@@ -416,7 +425,7 @@ MonoBehaviour:
     m_Bits: 4294967295
   crouchHeight: 1
   crouchSmoothSpeed: 12
-  playerCamera: {fileID: 0}
+  playerCamera: {fileID: 7781250480078072211}
   mouseSensitivity: 0.1
   gamepadSensitivity: 120
   xClamp: 85
@@ -431,12 +440,12 @@ MonoBehaviour:
   sprintFOV: 70
   crouchFOV: 50
   fovSmooth: 5
-  staminaLowFOV: 55
   moveAction: {fileID: 1694320282576458248, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   lookAction: {fileID: -3454076954625056602, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   jumpAction: {fileID: 6899485610894698989, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   sprintAction: {fileID: 2535853813721091136, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   crouchAction: {fileID: -523509828791251988, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
+  useStamina: 1
   staminaManager: {fileID: 7275677844806954135}
   volume: {fileID: 5111511963876204756}
   crouchingVignetteIntensity: 0.4
@@ -454,7 +463,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   MaxRate: 420
-  TargetFrameRate: 120
 --- !u!114 &1986033432093200446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -469,10 +477,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractionSystem
   playerCamera: {fileID: 7781250480078072211}
   objectParent: {fileID: 6288811028376680203}
+  cursor: {fileID: 8614183613717247508}
   interactionRange: 3
-  interactableLayerMask:
-    serializedVersion: 2
-    m_Bits: 87
+  interactableTag: Interactable
   defaultHoldOffset: {x: 0.5, y: -0.5, z: 2}
   interactActionReference: {fileID: 6435215734560450158, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   dropActionReference: {fileID: 3760013428341704882, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
@@ -520,7 +527,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AntiUnderworldFalling
   targetObject: {fileID: 1572644712248623499}
   respawnHeight: -50
-  UseOwnRespawnPosition: 0
+  useOwnRespawnPosition: 0
   respawnPosition: {x: 12, y: 20, z: -30}
 --- !u!114 &5291609373900696056
 MonoBehaviour:
@@ -535,9 +542,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pixelization
   renderTexture: {fileID: 8400000, guid: ed56682055298bc4e86505a3424ee657, type: 2}
-  pixelizationFactor: 6
-  pixelizationEnabled: 1
-  filterMode: 0
+  _pixelizationFactor: 2
+  _pixelizationEnabled: 1
+  _filterMode: 0
 --- !u!95 &8861071236910366934
 Animator:
   serializedVersion: 7
@@ -1385,6 +1392,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionSystemCursor
   cursor: {fileID: 8910386008765456264}
+  notActiveColor: {r: 0, g: 0, b: 0, a: 0}
+  interactableColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!1 &4676835727179287582
 GameObject:
   m_ObjectHideFlags: 0
