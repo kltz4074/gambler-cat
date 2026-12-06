@@ -120,7 +120,16 @@ public class InteractionSystem : MonoBehaviour
         return interactable;
     }
     private void PickupItem(ItemBase item)
-    {      
+    {
+
+
+        Rigidbody rb = item.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            rb.isKinematic = true;
+            rb.useGravity = false;
+        }
+
 
         Collider itemCollider = item.GetComponent<Collider>();
         if (itemCollider != null && playerCollider != null)
@@ -134,13 +143,7 @@ public class InteractionSystem : MonoBehaviour
             return;
         }
 
-        Rigidbody rb = item.GetComponent<Rigidbody>();
-        if (rb != null)
-        {
-            rb.isKinematic = true;
-            rb.useGravity = false;
-        }
-        
+
         holdingItem = item;
         item.OnInteract();
 
