@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -49,6 +50,8 @@ public class SpiderMonster : MonoBehaviour
             //If player is visible
             if (PlayerIsVisible())
             {
+                Debug.Log("spider sees the player!");
+
                 //If idle coroutine is running, stop it
                 if (idleCoroutine != null)
                 {
@@ -57,6 +60,7 @@ public class SpiderMonster : MonoBehaviour
                     idleCoroutine = null;
                 }
 
+                Debug.Log("moving towards the player!"); 
                 //Move to player
                 agent.isStopped = false;
                 agent.SetDestination(playerTransform.position);
@@ -141,15 +145,6 @@ public class SpiderMonster : MonoBehaviour
     private bool PlayerIsVisible()
     {
         Plane[] planes = GeometryUtility.CalculateFrustumPlanes(monsterCamera);
-
-        foreach(var plane in planes)
-        {
-            if (plane.GetDistanceToPoint(playerTransform.transform.position) < 0)
-            {
-                return false;
-            }
-        }
-
-        return true;
+        return planes.All(plane => plane.GetDistanceToPoint(playerTransform.position) >= 0);
     }
 }
