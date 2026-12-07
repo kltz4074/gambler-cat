@@ -1,10 +1,42 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "GunItemsData", menuName = "ScriptableObject/Item/GunData")]
+[CreateAssetMenu(fileName = "GunItemData", menuName = "ScriptableObject/Item/GunItemData")]
 public class GunItemData : ScriptableObject
 {
-    [field: SerializeField] public float startingCharge { get; private set; } = 0;
-    [field: SerializeField] public int maxEnemyHit { get; private set; } = 1;
-    [field: SerializeField] public bool canDestoyObjects { get; private set; } = false;
-    [field: SerializeField] public float range { get; private set; } = 10000f;
+    public event Action OnNewCharge;
+    public event Action OnShoot;
+    
+    [field:SerializeField] public GunBullet bulletPrefab { get; private set; }
+    
+    [field:SerializeField] public float projectileSpeed { get; private set; } = 0;
+    
+    [field:SerializeField] public List<ChargedBulletData> bulletsData { get; private set; } = new();
+    
+    [field:SerializeField] public float chargeRate { get; private set; } = 1f;
+    
+    private float currentCharge = 1;
+
+    public void Initialize()
+    {
+        currentCharge = 1;
+    }
+    
+    public ChargedBulletData Shoot()
+    {
+        ChargedBulletData chargeData = bulletsData.LastOrDefault(x => x.startingCharge <= currentCharge);
+        currentCharge = 1;
+        OnShoot?.Invoke();
+        OnNewCharge?.Invoke();
+        return chargeData;
+    }
+
+    public void AddCharge(float addedCharge)
+    {
+        currentCharge += addedCharge;
+        Debug.Log("Current Charge : " + currentCharge);
+        OnNewCharge?.Invoke();
+    }
 }

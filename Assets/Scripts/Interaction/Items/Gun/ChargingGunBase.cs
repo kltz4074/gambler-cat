@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public abstract class ChargingGunBase : MonoBehaviour
 {
     [SerializeField] protected GunItem gunItem = null;
+    [SerializeField] protected GunItemData gunData = null;
     [SerializeField] public InputActionReference chargeGunInput;
 
     private bool isPerforming = false;

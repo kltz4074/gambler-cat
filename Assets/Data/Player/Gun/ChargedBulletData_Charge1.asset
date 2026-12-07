@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 060c128cf2465444989a10cc23136c94, type: 3}
-  m_Name: GunItemsData_Charge0
-  m_EditorClassIdentifier: Assembly-CSharp::GunItemData
-  <_startingCharge>k__BackingField: 0
-  <_maxEnemyHit>k__BackingField: 1
-  <_canDestoyObjects>k__BackingField: 0
-  <_range>k__BackingField: 10000
+  m_Name: ChargedBulletData_Charge1
+  m_EditorClassIdentifier: Assembly-CSharp::ChargedBulletData
+  <startingCharge>k__BackingField: 1
+  <projectileRadiusMultiplier>k__BackingField: 1
+  <impactRadiusMultiplier>k__BackingField: 0
+  <isPiercing>k__BackingField: 0
+  <canDestroyWalls>k__BackingField: 0

@@ -11,10 +11,698 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/GunItem.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/GunItem.cs.meta" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge0.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge0.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge1.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge1.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge3.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge3.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge6.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemsData_Charge6.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGBrush.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGBrush.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGModel.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGNode.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGNode.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGOperation.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/CSGOperation.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ChildNodeData.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ChildNodeData.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/CompareShape.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/CompareShape.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/CompareTransformation.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/CompareTransformation.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ComponentUpgrader.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ComponentUpgrader.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/GeometryWireframe.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/GeometryWireframe.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/HierarchyItem.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/HierarchyItem.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ParentNodeData.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Components/Runtime/Utility/ParentNodeData.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMesh.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMesh.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMeshInstance.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMeshInstance.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMeshUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushMeshUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushValidation.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/BrushValidation.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTree.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTree.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeBranch.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeBranch.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeBrush.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeBrush.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeNode.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/CSGTreeNode.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/BrushMeshInstance.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/BrushMeshInstance.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGManager.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGManager.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTree.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTree.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeBranch.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeBranch.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeBrush.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeBrush.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeNode.Native.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Native/CSGTreeNode.Native.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Version.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Editor/Version.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/CSGOperationType.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/CSGOperationType.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/GeneratedMeshContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/GeneratedMeshContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/GeneratedMeshDescription.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/GeneratedMeshDescription.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/MeshQuery.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/MeshQuery.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/SurfaceLayers.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/SurfaceLayers.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/VertexChannelFlags.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Foundation/Runtime/VertexChannelFlags.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Editor/BrushFactory.Legacy.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Editor/BrushFactory.Legacy.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Editor/BrushFactory.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Editor/BrushFactory.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/CSGPlane.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/CSGPlane.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/ControlMesh.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/ControlMesh.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/Shape.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/Shape.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/Surface.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/Surface.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/TexGen.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/TexGen.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/TexGenFlags.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/API/Legacy/Runtime/TexGenFlags.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Documentation.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Documentation.pdf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/GUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/GUI/infobg_blk.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/GUI/infobg_blk.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_addition_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_addition_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_addition_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_addition_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_intersection_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_intersection_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_intersection_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_intersection_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_subtraction_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_subtraction_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_subtraction_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_csg_subtraction_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_grid.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_grid.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_grid_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_grid_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_gridsnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_gridsnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_gridsnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_gridsnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_nosnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_nosnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_nosnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_nosnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_pass_through.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_pass_through.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_pass_through_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_pass_through_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_rebuild.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_rebuild.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_rebuild_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_rebuild_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_relsnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_relsnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_relsnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_relsnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_behind.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_behind.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_behind_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_behind_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_front.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_front.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_front_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_remove_front_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_snapping.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_snapping.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_snapping_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_snapping_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_split.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_split.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_split_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_split_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_wireframe.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_wireframe.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_wireframe_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pers_wireframe_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_addition_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_addition_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_addition_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_addition_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_intersection_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_intersection_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_intersection_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_intersection_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_subtraction_small.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_subtraction_small.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_subtraction_small_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_csg_subtraction_small_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_grid.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_grid.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_grid_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_grid_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_gridsnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_gridsnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_gridsnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_gridsnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_nosnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_nosnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_nosnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_nosnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_pass_through.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_pass_through.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_pass_through_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_pass_through_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_rebuild.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_rebuild.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_rebuild_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_rebuild_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_relsnap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_relsnap.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_relsnap_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_relsnap_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_behind.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_behind.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_behind_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_behind_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_front.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_front.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_front_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_remove_front_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_snapping.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_snapping.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_snapping_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_snapping_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_split.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_split.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_split_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_split_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_wireframe.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_wireframe.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_wireframe_on.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Icons/icon_pro_wireframe_on.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/background.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/background.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/coloredPolygon.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/coloredPolygon.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customDot.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customDot.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customNoDepthSurface.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customNoDepthSurface.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customSurface.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customSurface.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customThickWire.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customThickWire.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customWire.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customWire.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customWireDotted.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/customWireDotted.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/genericLine.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/genericLine.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/grid.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/grid.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/noZTestGenericLine.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/noZTestGenericLine.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/orthogrid.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/orthogrid.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/specialSurface.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/specialSurface.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/transparentSpecialSurface.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/transparentSpecialSurface.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/zTestGenericLine.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Shaders/zTestGenericLine.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/castShadows.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/castShadows.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/collider.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/collider.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/culled.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/culled.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/discarded.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/discarded.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/hidden.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/hidden.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/invisible.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/invisible.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/receiveShadows.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/receiveShadows.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/shadowOnly.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/shadowOnly.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/trigger.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Resources/Textures/trigger.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Attributes.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Attributes/CSGModelModifiedEventAttribute.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Attributes/CSGModelModifiedEventAttribute.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Bindings.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Bindings/NativeMethodBindings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Bindings/NativeMethodBindings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Bindings/NativeMethods.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Bindings/NativeMethods.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/BrushTraits.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/BrushTraits.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/BrushUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/BrushUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ControlMeshUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ControlMeshUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/GeometryUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/GeometryUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/MaterialUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/MaterialUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ModelTraits.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ModelTraits.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/OperationsUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/OperationsUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ShapePolygonUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ShapePolygonUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ShapeUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/ShapeUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/SurfaceUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Helpers/SurfaceUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/CSGModelManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/CSGModelManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/CSGSceneManagerInstance.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/CSGSceneManagerInstance.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Caches.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Caches.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.DefaultModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.DefaultModel.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Hierarchy.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Hierarchy.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Lifetime.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Lifetime.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Registration.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.Registration.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.UpdateMeshes.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/InternalCSGModelManager.UpdateMeshes.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.Build.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.Build.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.Export.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.Export.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/MeshInstanceManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/RectangleSelectionManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/RectangleSelectionManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/SceneViewEventHandler.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/SceneViewEventHandler.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UnityCompilerDefineManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UnityCompilerDefineManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UnityGridManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UnityGridManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UpdateLoop.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Managers/UpdateLoop.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/BrushOperations.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/BrushOperations.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/ControlMeshOperations.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/ControlMeshOperations.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/TransformOperations.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/Operations/TransformOperations.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/UndoGroup.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Control/UndoGroup.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/GUIConstants.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/GUIConstants.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Hierarchy.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Hierarchy/HierarchyItemExtension.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Hierarchy/HierarchyItemExtension.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Hierarchy/ParentNodeDataExtension.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Hierarchy/ParentNodeDataExtension.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/AABB.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/AABB.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/BoundsUtilities.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/BoundsUtilities.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/BrushIntersection.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/BrushIntersection.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/SceneQueryUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SceneQuery/SceneQueryUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/BrushSelection.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/BrushSelection.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/ControlMeshState.Selection.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/ControlMeshState.Selection.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/ControlMeshState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/ControlMeshState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/FilteredSelection.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/FilteredSelection.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/SelectBrushSurface.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/SelectBrushSurface.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/SelectionUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/SelectionUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/TransformSelection.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Selection/TransformSelection.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/CSGSettings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/CSGSettings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/ColorSettings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/ColorSettings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/KeyEvent.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/KeyEvent.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/Keys.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/Settings/Keys.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SnappedPoint.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/SnappedPoint.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/TexGenState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/TexGenState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/TypeConstants.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Data/TypeConstants.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Utility.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Utility/PrefabUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Utility/PrefabUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Utility/VisibilityUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/Utility/VisibilityUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/ISceneDragTool.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/ISceneDragTool.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.BrushDragOnSurface.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.BrushDragOnSurface.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.Materials.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.Materials.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.Meshes.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragTool.Meshes.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragToolManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/DragAndDrop/SceneDragToolManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/CSGModelComponent.Inspector.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/CSGModelComponent.Inspector.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/CSGModelComponent.Inspector.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/CSGModelComponent.Inspector.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/ExportedModelComponent.Editor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/ExportedModelComponent.Editor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/GeneratedMeshesComponent.Editor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/ComponentEditorWindows/GeneratedMeshesComponent.Editor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeSelection.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeSelection.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeSelection.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeSelection.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeToolWindow.Editor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeToolWindow.Editor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeToolWindow.SceneGUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModeToolWindow.SceneGUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Clip.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Common.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Common.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Common.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Common.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Edit.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Generate.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Place.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/EditMode.Surface.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/CylinderDefinition.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/CylinderDefinition.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Base.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Base.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.Settings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.Settings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Box.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.Settings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.Settings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Cylinder.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.ExtrudedBase.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.ExtrudedBase.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.FreeDraw.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.Settings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.Settings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.LinearStairs.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.Settings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.Settings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.Sphere.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.Settings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.Settings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Generator.SpiralStairs.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/IGenerator.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/IGenerator.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/IShapeSettings.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/IShapeSettings.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Outline2D.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/Generators/Outline2D.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/IEditMode.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditModeGUI/EditModes/IEditMode.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditorWindow.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditorWindow/Debug.HierarchyWindow.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/EditorWindow/Debug.HierarchyWindow.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/HierarchyWindowItemGUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/HierarchyWindowItemGUI/HierarchyWindowItemGUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/HierarchyWindowItemGUI/HierarchyWindowItemGUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PreferenceWindows.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PreferenceWindows/CSGKeys.PreferenceWindow.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PreferenceWindows/CSGKeys.PreferenceWindow.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PreferenceWindows/CSGOptions.PreferenceWindow.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PreferenceWindows/CSGOptions.PreferenceWindow.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PropertyDrawers.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PropertyDrawers/EnumAsFlags.PropertyDrawer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/PropertyDrawers/EnumAsFlags.PropertyDrawer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SceneViewBottomBar.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SceneViewBottomBar.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SceneViewBottomBar.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SceneViewBottomBar.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SurfaceVisibilityPopup.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewBottomBarGUI/SurfaceVisibilityPopup.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewInfoGUI.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewInfoGUI/SceneViewInfo.GUI.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewInfoGUI/SceneViewInfo.GUI.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewInfoGUI/SceneViewInfo.GUIContents.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/SceneViewInfoGUI/SceneViewInfo.GUIContents.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_EditorGUIUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_EditorGUIUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_GUIStyleUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_GUIStyleUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_HandleUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CSG_HandleUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CameraUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/CameraUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/Tooltip.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/Tooltip.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/TooltipContentState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/TooltipContentState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/TooltipUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/GUI/Utility/TooltipUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Grid.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Grid/CSGGrid.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Grid/CSGGrid.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Grid/GridUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Grid/GridUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGBounds.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGBounds.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGDisc.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGDisc.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGFreeMove.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGFreeMove.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGFreeRotate.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGFreeRotate.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGHandles.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGHandles.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGScaleSlider.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGScaleSlider.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGSlider1D.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGSlider1D.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGSlider2D.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Handles/CSGSlider2D.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/BrushOutlineManager.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/BrushOutlineManager.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/BrushOutlineRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/BrushOutlineRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/CSGRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/CSGRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/LineMeshRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/LineMeshRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PaintUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PaintUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PointMeshRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PointMeshRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PolygonMeshRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/PolygonMeshRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/RotationCircle.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Rendering/RotationCircle.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/SceneToolRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/SceneToolRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Utility.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Utility/CursorUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Scene/Utility/CursorUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Units.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Scripts/View/Units.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/Editor/ExporterMenu.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/Editor/ExporterMenu.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXExporter.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXExporter.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXMeshToString.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXMeshToString.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXModelPostProcessor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXModelPostProcessor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXUnityMaterialGetter.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXUnityMaterialGetter.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXUnityMeshGetter.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/FBXUnityMeshGetter.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/license" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/license.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/readme.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Editor/Thirdparty/UnityFBXExporter/readme.md.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/License.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/License.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Release-notes.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Release-notes.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Default.physicMaterial" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Default.physicMaterial.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Floor.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Floor.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Wall.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Wall.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Window.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Materials/Window.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Attributes.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Attributes/EnumAsFlagsAttribute.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Attributes/EnumAsFlagsAttribute.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/CSGModelExported.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/CSGModelExported.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/GeneratedMeshInstance.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/GeneratedMeshInstance.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/GeneratedMeshes.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/GeneratedMeshes.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/InternalFlags.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/InternalFlags.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Legacy.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Legacy/LegacyGeneratedMeshContainer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Legacy/LegacyGeneratedMeshContainer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Shape.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Shape/MathConstants.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Components/Shape/MathConstants.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Managers.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Managers/CSGSceneManagerInterface.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Managers/CSGSceneManagerInterface.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Managers/CSGSceneManagerRedirector.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Managers/CSGSceneManagerRedirector.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Utility.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Utility/GameObjectExtensions.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Utility/GameObjectExtensions.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Utility/MeshUtility.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Scripts/Utility/MeshUtility.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Floor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Floor.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Wall.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Wall.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Window.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/Window.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/roughess.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/RealtimeCSG/Runtime/Textures/roughess.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test_gun_mechanics.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test_gun_mechanics.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGunBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGunBase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGun_Code.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGun_Code.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/inputManager/PlayerInput.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/inputManager/PlayerInput.inputactions" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/DynamicsManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/DynamicsManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -29,71 +717,73 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/ILViewer/9f9fe519bd0b4440b9ff6bbcb631d7a08400/2e/a4ba4c58/0200000Fpdb14.il" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b6535aa091d41cf8b3ca222ed9ceef0212600/31/7d80e13f/Behaviour.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b6535aa091d41cf8b3ca222ed9ceef0212600/73/d8463f2e/MonoBehaviour.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/2d493256d91544e79548935e5a49a1252b400/e3/c0f56956/Physics.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/GunItemData.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Utility.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Actions/InputActionState.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Utilities/DelegateHelpers.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/gauth/source/git/Perso/gambler-cat/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/gauth/source/git/Perso/gambler-cat/Assets/Scripts/Interaction/Items/GunItem.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000530605810602" />
-      <entry key="S2" value="1.0854245473039015" />
-      <entry key="S5" value="1.3962406758901538" />
-      <entry key="S10" value="1.7615847486061156" />
-      <entry key="S30" value="2.6325676202457258" />
-      <entry key="S60" value="5.223348091417479" />
-      <entry key="M2" value="11.720616051642741" />
-      <entry key="M5" value="25.690288053721712" />
-      <entry key="M10" value="41.50632108894694" />
-      <entry key="M15" value="55.504422135566756" />
-      <entry key="M30" value="94.66938000855079" />
-      <entry key="H1" value="165.75343422953028" />
-      <entry key="H2" value="273.50035397201026" />
-      <entry key="H4" value="386.1345574464179" />
-      <entry key="D1" value="544.5751196049556" />
-      <entry key="W1" value="580.6693747079127" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000196942946" />
+      <entry key="S5" value="1.0012316738085256" />
+      <entry key="S10" value="1.0494777300981402" />
+      <entry key="S30" value="1.584784539715253" />
+      <entry key="S60" value="2.1644791461223845" />
+      <entry key="M2" value="2.97506074281488" />
+      <entry key="M5" value="4.243597851691438" />
+      <entry key="M10" value="5.431525687513758" />
+      <entry key="M15" value="8.319462274372917" />
+      <entry key="M30" value="35.18459307598012" />
+      <entry key="H1" value="133.3851260173679" />
+      <entry key="H2" value="333.39281062913756" />
+      <entry key="H4" value="594.9239933851771" />
+      <entry key="D1" value="1062.0720961752365" />
+      <entry key="W1" value="1185.6520802828811" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.8576639018427073E-44" />
-      <entry key="MS500" value="2.0241997699572324E-9" />
-      <entry key="S2" value="0.010581361943484156" />
-      <entry key="S5" value="0.3036435249112893" />
-      <entry key="S10" value="1.022875052531977" />
-      <entry key="S30" value="2.6911695917887215" />
-      <entry key="S60" value="4.298688630275094" />
-      <entry key="M2" value="6.777886601378668" />
-      <entry key="M5" value="12.337190109367128" />
-      <entry key="M10" value="19.426217784349657" />
-      <entry key="M15" value="25.389053731003226" />
-      <entry key="M30" value="40.980549656952746" />
-      <entry key="H1" value="64.76522870597253" />
-      <entry key="H2" value="93.47218030551913" />
-      <entry key="H4" value="119.36348295034014" />
-      <entry key="D1" value="152.5217220650466" />
-      <entry key="W1" value="159.74326069261747" />
+      <entry key="MS100" value="1.3504105430944E-64" />
+      <entry key="MS500" value="1.684255037064302E-13" />
+      <entry key="S2" value="7.47429280124619E-4" />
+      <entry key="S5" value="0.08440738012643535" />
+      <entry key="S10" value="0.49166244715050667" />
+      <entry key="S30" value="1.8845976291701239" />
+      <entry key="S60" value="2.777499637747819" />
+      <entry key="M2" value="3.623847730710247" />
+      <entry key="M5" value="4.675551091325643" />
+      <entry key="M10" value="5.51698551455896" />
+      <entry key="M15" value="6.957220453119324" />
+      <entry key="M30" value="16.063491541150743" />
+      <entry key="H1" value="42.00337542983603" />
+      <entry key="H2" value="91.51913229297354" />
+      <entry key="H4" value="154.75497359644393" />
+      <entry key="D1" value="263.80548264600725" />
+      <entry key="W1" value="291.93984138030436" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.06652313640333499" />
-      <entry key="MS500" value="0.5815763978915844" />
-      <entry key="S2" value="0.9435802036589576" />
-      <entry key="S5" value="1.5450532048798955" />
-      <entry key="S10" value="2.588216319561295" />
-      <entry key="S30" value="5.140041683527605" />
-      <entry key="S60" value="9.384435686284803" />
-      <entry key="M2" value="18.399947329076483" />
-      <entry key="M5" value="37.955880179450624" />
-      <entry key="M10" value="60.87309243317187" />
-      <entry key="M15" value="80.8401702471571" />
-      <entry key="M30" value="135.60375449713507" />
-      <entry key="H1" value="230.47763001320834" />
-      <entry key="H2" value="366.9390993160449" />
-      <entry key="H4" value="505.474880886569" />
-      <entry key="D1" value="697.091522287541" />
-      <entry key="W1" value="740.4118288140834" />
+      <entry key="MS100" value="0.2871745887492588" />
+      <entry key="MS500" value="0.7791645796605543" />
+      <entry key="S2" value="0.9400840155646624" />
+      <entry key="S5" value="1.0510813089061226" />
+      <entry key="S10" value="1.4947362926596752" />
+      <entry key="S30" value="3.413080361793484" />
+      <entry key="S60" value="4.899523029642961" />
+      <entry key="M2" value="6.571222905250757" />
+      <entry key="M5" value="8.905129007317885" />
+      <entry key="M10" value="10.939740762251294" />
+      <entry key="M15" value="15.267331688045633" />
+      <entry key="M30" value="51.230423211654035" />
+      <entry key="H1" value="175.36103735442677" />
+      <entry key="H2" value="424.88023164828" />
+      <entry key="H4" value="749.650925117069" />
+      <entry key="D1" value="1325.8691371635343" />
+      <entry key="W1" value="1477.5905709123479" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -105,26 +795,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Attach to Unity Editor.Attach to Unity Editor.executor": "Debug",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "production/gun",
-    "ignore.virus.scanning.warn.message": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;production/gun&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Unity.exe" />
@@ -146,11 +836,11 @@
       <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="23124">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" value="23124" />
+      <option name="pid" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -170,6 +860,7 @@
       <updated>1796570604889</updated>
       <workItem from="1796570604890" duration="2118000" />
       <workItem from="1796579288424" duration="13637000" />
+      <workItem from="1796648102564" duration="12608000" />
     </task>
     <servers />
   </component>
@@ -201,19 +892,6 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs</url>
-          <line>17</line>
-          <properties documentPath="C:\Users\gauth\source\git\Perso\gambler-cat\Assets\Scripts\Interaction\Items\Gun\GunItem.cs" containingFunctionPresentation="Method 'OnActivated'">
-            <startOffsets>
-              <option value="486" />
-            </startOffsets>
-            <endOffsets>
-              <option value="494" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="6" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

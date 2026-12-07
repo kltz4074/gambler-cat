@@ -1,0 +1,115 @@
+using System.Collections;
+using UnityEngine;
+
+public class GunBullet : MonoBehaviour
+{
+    [Header("Fade")]
+    [SerializeField] private float fadeTime = 1f; 
+    
+    [Header("Collision")]
+    [SerializeField] private float baseRadius = 0.1f;
+    [SerializeField] private LayerMask enemyMask;
+    [SerializeField] private LayerMask propsMask;
+    [SerializeField] private LayerMask wallsMask;
+    [SerializeField] private string spentBulletLayerName;
+    
+    //Movement
+    private float speed = 0;
+    private float radius = 0;
+    
+    //Behaviour
+    private bool isPiercing = false;
+    private bool canDestroyWalls = false;
+    
+    private bool isFading = false;
+
+    private SphereCollider collider = null;
+    private Rigidbody rb = null;
+
+    private void Awake()
+    {
+        collider = GetComponent<SphereCollider>();
+        collider.isTrigger = true;
+        
+        rb = GetComponent<Rigidbody>();
+        rb.useGravity = false;
+        rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
+        
+        gameObject.transform.localScale = Vector3.one * baseRadius;
+    }
+
+    public void InitializeBullet(ChargedBulletData bulletData, float bulletSpeed)
+    {
+        speed = bulletSpeed;
+        collider.radius *= bulletData.projectileRadiusMultiplier;
+        isPiercing = bulletData.isPiercing;
+        canDestroyWalls = bulletData.canDestroyWalls;
+        isFading = false;
+        
+        rb.linearVelocity = transform.forward * speed;
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (isFading) 
+            return;
+
+        int otherLayer = 1 << other.gameObject.layer;
+
+        if ((0 & otherLayer) != 0 || (wallsMask.value & otherLayer) != 0)
+        {
+            if ((wallsMask.value & otherLayer) != 0 && canDestroyWalls)
+                Destroy(other.gameObject); //Maybe implement interface
+            
+            StopBullet();
+            return;
+        }
+
+        // Enemy
+        if ((enemyMask.value & otherLayer) != 0)
+        {
+            Destroy(other.gameObject); //Replace with method to take damage
+            if (!isPiercing) 
+                StopBullet();
+            
+            return;
+        }
+
+        // Prop
+        if ((propsMask.value & otherLayer) != 0)
+        {
+            if (isPiercing)
+            {
+                Destroy(other.gameObject);
+                return;
+            }
+
+            StopBullet();
+        }
+    }
+    
+    private void StopBullet()
+    {
+        isFading = true;
+
+        gameObject.layer = LayerMask.NameToLayer(spentBulletLayerName);
+        
+        collider.isTrigger = false;
+        
+        rb.useGravity = true;
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
+        StartCoroutine(Fade());
+    }
+
+    private IEnumerator Fade()
+    {
+        Vector3 start = transform.localScale;
+        for (float t = 0f; t < fadeTime; t += Time.deltaTime)
+        {
+            transform.localScale = Vector3.Lerp(start, Vector3.zero, t / fadeTime);
+            yield return null;
+        }
+        Destroy(gameObject);
+    }
+}

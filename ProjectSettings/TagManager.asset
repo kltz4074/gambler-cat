@@ -14,10 +14,10 @@ TagManager:
   - UI
   - Enemy
   - DestroyableObject
-  - 
-  - 
-  - 
-  - 
+  - SpentBullet
+  - Player
+  - Gun
+  - Wall
   - 
   - 
   - 
