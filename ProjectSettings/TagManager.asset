@@ -12,12 +12,12 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Enemy
+  - DestroyableObject
+  - SpentBullet
+  - Player
+  - Gun
+  - Wall
   - 
   - 
   - 

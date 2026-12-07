@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 740ef3dd5111f584d803a8ba8de5a82b, type: 3}
+  m_Name: GunItemData
+  m_EditorClassIdentifier: Assembly-CSharp::GunItemData
+  <bulletPrefab>k__BackingField: {fileID: 8061853807143385050, guid: f0b7beb610609384f9d01a2a5410e161, type: 3}
+  <projectileSpeed>k__BackingField: 20
+  <bulletsData>k__BackingField:
+  - {fileID: 11400000, guid: cf1baf2c952eebd4ba2cc96be15120b4, type: 2}
+  - {fileID: 11400000, guid: 7731d35ffbd5ccc46aec9dfce67a3d4d, type: 2}
+  - {fileID: 11400000, guid: 52a8de38a72cf074694816eda86eb006, type: 2}
+  <chargeRate>k__BackingField: 1
