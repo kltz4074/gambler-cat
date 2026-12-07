@@ -36,6 +36,7 @@ public class GunItemData : ScriptableObject
     public void AddCharge(float addedCharge)
     {
         currentCharge += addedCharge;
+        currentCharge = Mathf.Clamp(currentCharge, 0, bulletsData.Last().startingCharge);
         Debug.Log("Current Charge : " + currentCharge);
         OnNewCharge?.Invoke();
     }

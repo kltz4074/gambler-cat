@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class GunBullet : MonoBehaviour
@@ -25,6 +26,8 @@ public class GunBullet : MonoBehaviour
 
     private SphereCollider collider = null;
     private Rigidbody rb = null;
+    
+    private List<GameObject> hitEnemies = new();
 
     private void Awake()
     {
@@ -56,7 +59,8 @@ public class GunBullet : MonoBehaviour
 
         int otherLayer = 1 << other.gameObject.layer;
 
-        if ((0 & otherLayer) != 0 || (wallsMask.value & otherLayer) != 0)
+        //Wall & ground
+        if ((1 & otherLayer) != 0 || (wallsMask.value & otherLayer) != 0)
         {
             if ((wallsMask.value & otherLayer) != 0 && canDestroyWalls)
                 Destroy(other.gameObject); //Maybe implement interface
@@ -66,8 +70,9 @@ public class GunBullet : MonoBehaviour
         }
 
         // Enemy
-        if ((enemyMask.value & otherLayer) != 0)
+        if ((enemyMask.value & otherLayer) != 0 && !hitEnemies.Contains(other.gameObject))
         {
+            hitEnemies.Add(other.gameObject);
             Destroy(other.gameObject); //Replace with method to take damage
             if (!isPiercing) 
                 StopBullet();
