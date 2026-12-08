@@ -20,6 +20,8 @@ public class MenuManager : MonoBehaviour
     {
         gameStarted = false;
         selectedPanel = 0;
+
+        loadingScreen.FadeOut();
     }
 
     private void Update()

@@ -2,6 +2,7 @@ using NUnit.Framework;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class Settings : MonoBehaviour
@@ -66,6 +67,8 @@ public class Settings : MonoBehaviour
         globalVolumeText.text = globalVolume.ToString("F2");
 
         PlayerPrefs.SetFloat("Global Volume", globalVolume);
+
+        AudioListener.volume = globalVolume;
     }
 
     public void OnChangeResolution()
@@ -89,4 +92,5 @@ public class Settings : MonoBehaviour
             Screen.fullScreenMode = FullScreenMode.FullScreenWindow;
         }
     }
+
 }
