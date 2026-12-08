@@ -9,19 +9,27 @@ public class SpiderMonster : MonoBehaviour
 
     public Transform[] movePoints;
     private int currentMovePoint;
+    int pointAddAmount = 1;
+
+    public LayerMask wallLayer;
 
     public Camera monsterCamera;
 
     [SerializeField]
     private Transform playerTransform;
 
+    public bool canDetect;
     private float detectCounter;
     public float detectSpeed;
 
     //Stats
-    private bool isAttacking;
     public float moveSpeed;
+    public bool hasWaitTime;
     public float waitTime;
+
+    public bool hasFollowLimit;
+    public float followLimit;
+    private float followCounter;
 
     Coroutine idleCoroutine;
 
@@ -29,57 +37,80 @@ public class SpiderMonster : MonoBehaviour
     void Start()
     {
         //Default values
+        followCounter = 0.0f;
         currentMovePoint = 0;
         detectCounter = 0.0f;
-        isAttacking = false;
-
         agent.speed = moveSpeed;
     }
 
     private void Update()
     {
-        //Count time in seconds
-        detectCounter += Time.deltaTime;
-
-        //If its time to detect
-        if (detectCounter > detectSpeed)
+        if (canDetect)
         {
-            //Reset counter
-            detectCounter = 0.0f;
+            //Count time in seconds
+            detectCounter += Time.deltaTime;
 
-            //If player is visible
-            if (PlayerIsVisible())
+            //If its time to detect
+            if (detectCounter > detectSpeed)
             {
-                Debug.Log("spider sees the player!");
+                //Reset counter
+                detectCounter = 0.0f;
 
-                //If idle coroutine is running, stop it
-                if (idleCoroutine != null)
+                //If player is visible
+                if (PlayerIsVisible())
                 {
-                    Debug.Log("Spider Idle Coroutine Stoped");
-                    StopCoroutine(idleCoroutine);
-                    idleCoroutine = null;
+                    Debug.Log("Spider sees the player!");
+
+                    //If idle coroutine is running, stop it
+                    if (idleCoroutine != null)
+                    {
+                        Debug.Log("Spider Idle Coroutine Stoped");
+                        StopCoroutine(idleCoroutine);
+                        idleCoroutine = null;
+                    }
+
+                    Debug.Log("Moving towards the player!");
+                    //Move to player
+                    agent.isStopped = false;
+                    agent.SetDestination(playerTransform.position);
+
+                    //If monster has a follow time limit
+                    if (hasFollowLimit)
+                    {
+                        //Count time
+                        followCounter += Time.deltaTime;
+
+                        //If it's time to stop following
+                        if(followCounter > followLimit)
+                        {
+                            //Reset the counter
+                            followCounter = 0.0f;
+
+                            //Move to the current point from positions array
+                            agent.SetDestination(movePoints[0].position);
+
+                            //Monster can not detect
+                            canDetect = false;
+
+                            //If idle coroutine is NOT running, start it
+                            if (idleCoroutine == null)
+                                idleCoroutine = StartCoroutine(Idle());
+                        }
+                    }
+
+
+                }
+                //If player is not visible and monster is not moving
+                else if (agent.velocity.magnitude < 0.1f)
+                {
+
+                    //If idle coroutine is NOT running, start it
+                    if (idleCoroutine == null)
+                        idleCoroutine = StartCoroutine(Idle());
                 }
 
-                Debug.Log("moving towards the player!"); 
-                //Move to player
-                agent.isStopped = false;
-                agent.SetDestination(playerTransform.position);
-                isAttacking = true;
-
-                
             }
-            //If player is not visible and monster is not moving
-            else if (agent.velocity.magnitude < 0.1f)
-            {
-                //Stop moving
-                isAttacking = false;
-
-                //If idle coroutine is NOT running, start it
-                if (idleCoroutine == null)
-                    idleCoroutine = StartCoroutine(Idle());
-            }
-
-        }
+        }     
 
     }
 
@@ -92,14 +123,14 @@ public class SpiderMonster : MonoBehaviour
         //Start moving to current point
         agent.SetDestination(movePoints[currentMovePoint].position);
 
-        int pointAddAmount = 1;
-
         while (true)
         {
             //If we reached a point
             if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance)
             {
                 Debug.Log("Spider Switches Points");
+
+                canDetect = true;
 
                 currentMovePoint += pointAddAmount;
 
@@ -111,30 +142,33 @@ public class SpiderMonster : MonoBehaviour
                 if(currentMovePoint == 0)
                 {
                     pointAddAmount = 1;
-                }    
+                }
 
+                Debug.Log("Spider moves to point " + currentMovePoint.ToString());
                 //Start moving to current point
                 agent.SetDestination(movePoints[currentMovePoint].position);
 
             }
 
             //Stop moving logic
-            waitCounter += Time.deltaTime;
-            if(waitCounter > waitTime)
+            if (hasWaitTime)
             {
-                waitCounter = 0.0f;
+                waitCounter += Time.deltaTime;
+                if (waitCounter > waitTime)
+                {
+                    waitCounter = 0.0f;
 
-                //Stop moving
-                agent.isStopped = true;
+                    //Stop moving
+                    agent.isStopped = true;
 
-                //Wait some time
-                yield return new WaitForSeconds(2.0f);
+                    //Wait some time
+                    yield return new WaitForSeconds(2.0f);
 
-                //Start moving
-                agent.isStopped = false;
+                    //Start moving
+                    agent.isStopped = false;
+                }
             }
-
-
+          
             //Wait 1 frame
             yield return null;
         }
@@ -144,7 +178,43 @@ public class SpiderMonster : MonoBehaviour
 
     private bool PlayerIsVisible()
     {
-        Plane[] planes = GeometryUtility.CalculateFrustumPlanes(monsterCamera);
-        return planes.All(plane => plane.GetDistanceToPoint(playerTransform.position) >= 0);
+        //If player does exist
+        if (playerTransform != null)
+        {
+            Plane[] planes = GeometryUtility.CalculateFrustumPlanes(monsterCamera);
+
+            bool isInCameraView = planes.All(plane => plane.GetDistanceToPoint(playerTransform.position) >= 0);
+
+            bool isWallInBetween = false;
+
+            //Calculate raycast distance
+            float raycastDistance = (transform.position - playerTransform.position).magnitude;
+
+            //Calculate raycast direction
+            Vector3 raycastDirection = (playerTransform.position - transform.position).normalized;
+
+            //Raycast at walls
+            if (Physics.Raycast(transform.position, raycastDirection, out RaycastHit hit, raycastDistance, wallLayer))
+            {
+                isWallInBetween = true;
+            }
+
+            //If player is in view and there is no wall
+            if(isInCameraView && !isWallInBetween)
+            {
+                return true;
+            }
+            //If player is not in view or there is a wall
+            else
+            {
+                return false;
+            }
+        }
+        //If player doesn't exist
+        else
+        {
+            return false;
+        }
+        
     }
 }
