@@ -12,20 +12,11 @@
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animations/Gun/GunAnimationController.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animations/Gun/GunAnimationController.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Models/Gun/Gun_unity_ver.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Models/Gun/Gun_unity_ver.fbx.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGunBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGunBase.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGun_Code.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargingGun_Code.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/inputManager/PlayerInput.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/inputManager/PlayerInput.inputactions" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,6 +35,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b6535aa091d41cf8b3ca222ed9ceef0212600/73/d8463f2e/MonoBehaviour.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/2d493256d91544e79548935e5a49a1252b400/e3/c0f56956/Physics.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/Recoil.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Actions/InputActionState.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Utilities/DelegateHelpers.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/gauth/source/git/Perso/gambler-cat/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs" root0="SKIP_HIGHLIGHTING" />
@@ -51,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.1310500699345852E-262" />
-      <entry key="S2" value="5.865636464628256E-66" />
-      <entry key="S5" value="1.2135280658863443E-26" />
-      <entry key="S10" value="1.5555371202979914E-13" />
-      <entry key="S30" value="8.534290148197777E-5" />
-      <entry key="S60" value="0.013151517154002375" />
-      <entry key="M2" value="0.22777574767218514" />
-      <entry key="M5" value="4.800667648093048" />
-      <entry key="M10" value="19.338118023335795" />
-      <entry key="M15" value="33.19032202314711" />
-      <entry key="M30" value="64.07834301460011" />
-      <entry key="H1" value="110.59130539526062" />
-      <entry key="H2" value="213.966269738941" />
-      <entry key="H4" value="461.4540577530516" />
-      <entry key="D1" value="1366.8365313356835" />
-      <entry key="W1" value="1720.6088978641264" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000008079153" />
+      <entry key="S30" value="1.0019179198717851" />
+      <entry key="S60" value="1.0811096481583544" />
+      <entry key="M2" value="1.5568522322976694" />
+      <entry key="M5" value="3.1306146107048183" />
+      <entry key="M10" value="6.120121010868711" />
+      <entry key="M15" value="11.10250286760107" />
+      <entry key="M30" value="32.510661934847505" />
+      <entry key="H1" value="77.58878464718667" />
+      <entry key="H2" value="178.14176382109457" />
+      <entry key="H4" value="419.4277503595473" />
+      <entry key="D1" value="1350.4684821270325" />
+      <entry key="W1" value="1726.6473227120073" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0016197647379188" />
-      <entry key="MS500" value="1.276625235514763" />
-      <entry key="S2" value="1.756001792964193" />
-      <entry key="S5" value="2.1278849367651933" />
-      <entry key="S10" value="2.4362434783910407" />
-      <entry key="S30" value="2.771783094006206" />
-      <entry key="S60" value="2.8926099924011037" />
-      <entry key="M2" value="3.1218150305348487" />
-      <entry key="M5" value="4.376291650367942" />
-      <entry key="M10" value="7.121243935116495" />
-      <entry key="M15" value="9.882534564761638" />
-      <entry key="M30" value="16.736987871251817" />
-      <entry key="H1" value="28.662045292682148" />
-      <entry key="H2" value="55.07986549021574" />
-      <entry key="H4" value="116.09717176776219" />
-      <entry key="D1" value="333.8433101894442" />
-      <entry key="W1" value="417.62955926288686" />
+      <entry key="MS100" value="1.1886145520340582E-10" />
+      <entry key="MS500" value="0.010351617320665685" />
+      <entry key="S2" value="0.31897162590707706" />
+      <entry key="S5" value="0.6331415584093354" />
+      <entry key="S10" value="0.7957019296781106" />
+      <entry key="S30" value="0.9290344292571698" />
+      <entry key="S60" value="1.047018533161842" />
+      <entry key="M2" value="1.4840827537560077" />
+      <entry key="M5" value="2.480854064917866" />
+      <entry key="M10" value="3.568352514713253" />
+      <entry key="M15" value="4.977645975456719" />
+      <entry key="M30" value="10.454522749523774" />
+      <entry key="H1" value="22.149336200349147" />
+      <entry key="H2" value="47.962540659126816" />
+      <entry key="H4" value="107.71971616501945" />
+      <entry key="D1" value="332.15181189983133" />
+      <entry key="W1" value="421.42425329992534" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.018972129914424308" />
-      <entry key="MS500" value="0.5031989563591446" />
-      <entry key="S2" value="1.3176352516171783" />
-      <entry key="S5" value="1.8869071903829553" />
-      <entry key="S10" value="2.292701223772" />
-      <entry key="S30" value="2.7160951312266555" />
-      <entry key="S60" value="2.8763924171533364" />
-      <entry key="M2" value="3.3329799644776195" />
-      <entry key="M5" value="9.164695682515504" />
-      <entry key="M10" value="26.44563402088466" />
-      <entry key="M15" value="43.05815514165715" />
-      <entry key="M30" value="80.8007935084985" />
-      <entry key="H1" value="139.23938046121236" />
-      <entry key="H2" value="269.0305414048728" />
-      <entry key="H4" value="577.5325621610846" />
-      <entry key="D1" value="1700.6698107579234" />
-      <entry key="W1" value="2138.2366299259893" />
+      <entry key="MS100" value="0.0029399350548414156" />
+      <entry key="MS500" value="0.31584853752524117" />
+      <entry key="S2" value="1.0017119315057275" />
+      <entry key="S5" value="1.4684568163226583" />
+      <entry key="S10" value="1.7039676712865521" />
+      <entry key="S30" value="1.8977434337681445" />
+      <entry key="S60" value="2.1088110305292" />
+      <entry key="M2" value="3.0249206740363097" />
+      <entry key="M5" value="5.5990241735569155" />
+      <entry key="M10" value="9.679427603279073" />
+      <entry key="M15" value="16.07184333893127" />
+      <entry key="M30" value="42.95614737646428" />
+      <entry key="H1" value="99.72761836513558" />
+      <entry key="H2" value="226.0910774243076" />
+      <entry key="H4" value="527.1304236782105" />
+      <entry key="D1" value="1682.6103781171746" />
+      <entry key="W1" value="2148.069741821548" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -184,7 +176,7 @@
       <workItem from="1796579288424" duration="13637000" />
       <workItem from="1796648102564" duration="12608000" />
       <workItem from="1796663670473" duration="707000" />
-      <workItem from="1796818048034" duration="19934000" />
+      <workItem from="1796818048034" duration="22444000" />
     </task>
     <servers />
   </component>
@@ -216,6 +208,19 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/Scripts/Interaction/System/Interactables/IItem.cs</url>
+          <line>44</line>
+          <properties documentPath="C:\Users\gauth\source\git\Perso\gambler-cat\Assets\Scripts\Interaction\System\Interactables\IItem.cs" containingFunctionPresentation="Method 'OnInputActionPerformed'">
+            <startOffsets>
+              <option value="1008" />
+            </startOffsets>
+            <endOffsets>
+              <option value="1020" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="27" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

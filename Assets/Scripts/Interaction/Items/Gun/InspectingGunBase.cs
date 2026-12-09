@@ -33,12 +33,14 @@ public abstract class InspectingGunBase : MonoBehaviour
     {
         if (!isInspecting && gunItem.Grabbed)
         {
+            isInspecting = true;
             gunItem.canShoot = false;
             StartInspecting();
             animator.SetBool("IsInspecting", true);
         }
         else if (isInspecting && gunItem.Grabbed)
         {
+            isInspecting = false;
             gunItem.canShoot = true;
             EndInspecting();
             animator.SetBool("IsInspecting", false);

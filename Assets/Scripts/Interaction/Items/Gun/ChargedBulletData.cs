@@ -4,6 +4,7 @@ using UnityEngine;
 public class ChargedBulletData : ScriptableObject
 {
     [field:SerializeField] public float startingCharge { get; private set; } = 0;
+    [field: SerializeField] public float damage { get; private set; } = 1;
     [field:SerializeField] public float projectileRadiusMultiplier { get; private set; } = 0;
     [field:SerializeField] public float impactRadiusMultiplier { get; private set; } = 0;
     
