@@ -32,7 +32,7 @@ public class GunItem : ItemBase
         if (!canShoot)
             return;
         
-        recoil.Fire();
+        //recoil.Fire();
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData, gunData.projectileSpeed);

@@ -42,13 +42,11 @@ public class CrankLever : MonoBehaviour
     {
         if (inputActionMouseClick != null)
         {
-            inputActionMouseClick.action.Enable();
             inputActionMouseClick.action.started += OnInputActionStarted;
             inputActionMouseClick.action.canceled += OnInputActionCanceled;
         }
         else
         {
-            inputActionMouseClickBackup.Enable();
             inputActionMouseClickBackup.started += OnInputActionStarted;
             inputActionMouseClick.action.canceled += OnInputActionCanceled;
         }
@@ -60,13 +58,11 @@ public class CrankLever : MonoBehaviour
         {
             inputActionMouseClick.action.started -= OnInputActionStarted;
             inputActionMouseClick.action.canceled -= OnInputActionCanceled;
-            inputActionMouseClick.action.Disable();
         }
         else
         {
             inputActionMouseClickBackup.started -= OnInputActionStarted;
             inputActionMouseClickBackup.canceled -= OnInputActionCanceled;
-            inputActionMouseClickBackup.Disable();
         }
     }
 
