@@ -9,6 +9,7 @@ public class ItemBase : Interactable
     [HideInInspector] public bool Grabbed;
 
     private bool _isActivated;
+    private bool isHolding = false;
 
     private void OnEnable()
     {
@@ -16,6 +17,8 @@ public class ItemBase : Interactable
         {
             activateItem.action.Enable();
             activateItem.action.performed += OnInputActionPerformed;
+            activateItem.action.started += OnInputActionStarted;
+            activateItem.action.canceled += OnInputActionCanceled;
         }
     }
 
@@ -25,6 +28,8 @@ public class ItemBase : Interactable
         {
             activateItem.action.Disable();
             activateItem.action.performed -= OnInputActionPerformed;
+            activateItem.action.started -= OnInputActionStarted;
+            activateItem.action.canceled -= OnInputActionCanceled;
         }
     }
 
@@ -37,6 +42,9 @@ public class ItemBase : Interactable
         }
 
         _isActivated = activateItem.action.IsPressed();
+        
+        if (isHolding)
+            OnHolding();
     }
 
     
@@ -47,10 +55,27 @@ public class ItemBase : Interactable
             OnActivated();
         }
     }
+    
+    private void OnInputActionStarted(InputAction.CallbackContext obj)
+    {
+        if (!Grabbed)
+            return;
+        
+        isHolding = true;
+    }
+    
+    private void OnInputActionCanceled(InputAction.CallbackContext obj)
+    {
+        if (!Grabbed)
+            return;
+        
+        isHolding = false;
+    }
 
     public bool IsItemEnabled => _isActivated;
     public override void OnInteract() { Debug.Log($"Picked up {ScItem.name}"); }
     public virtual void OnActivated() { Debug.Log($"Activated {ScItem.name}"); }
+    public virtual void OnHolding() {}
 
     public virtual void OnItemUpdate() { }
 

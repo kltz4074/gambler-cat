@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class GunItem : ItemBase
@@ -8,17 +9,20 @@ public class GunItem : ItemBase
     [SerializeField] private Recoil recoil = null;
     [SerializeField] private Transform muzzle = null;
     [SerializeField] private Animator animator = null;
-
+    
     [HideInInspector] public bool canShoot = true;
+    private float bulletsInterval = 0;
+    private bool bulletsIntervalResolved = true;
 
     private void Awake()
     {
         gunData.Initialize();
+        bulletsInterval = 1f / gunData.FireRate;
     }
 
-    public override void OnActivated() // on Left mouse button pressed  (fire)
+    public override void OnHolding()
     {
-        base.OnActivated();
+        base.OnHolding();
         ShootBullet();
     }
 
@@ -35,14 +39,23 @@ public class GunItem : ItemBase
 
     private void ShootBullet()
     {
-        if (!canShoot)
+        if (!canShoot || !bulletsIntervalResolved)
             return;
         
+        StartCoroutine(FireCooldownCoroutine());
         recoil?.Fire();
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData, gunData.projectileSpeed);
         animator.SetTrigger("Shoot");
     }
+
+    private IEnumerator FireCooldownCoroutine()
+    {
+        bulletsIntervalResolved = false;
+        yield return new WaitForSeconds(bulletsInterval);
+        bulletsIntervalResolved = true;
+    }
+
     
 }

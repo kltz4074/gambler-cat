@@ -9,6 +9,7 @@ public class GunItemData : ScriptableObject
     public event Action OnNewCharge;
     public event Action OnShoot;
     
+    [field:SerializeField] public float FireRate { get; private set; } = 2f;
     [field:SerializeField] public GunBullet bulletPrefab { get; private set; }
     
     [field:SerializeField] public float projectileSpeed { get; private set; } = 0;
@@ -18,6 +19,7 @@ public class GunItemData : ScriptableObject
     [field:SerializeField] public float chargeRate { get; private set; } = 1f;
     
     private float currentCharge = 1;
+    
 
     public void Initialize()
     {
