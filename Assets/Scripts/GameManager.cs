@@ -13,6 +13,8 @@ public class GameManager : MonoBehaviour
 
     private bool sceneLoading;
 
+    public GameObject testSoundPrefab;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -44,6 +46,12 @@ public class GameManager : MonoBehaviour
                 Cursor.visible = false;
                 Time.timeScale = 1.0f;
             }
+        }
+
+        //Test sound
+        if (Input.GetKeyDown(KeyCode.L))
+        {
+            Instantiate(testSoundPrefab, transform.position, Quaternion.identity);
         }
     }
 
