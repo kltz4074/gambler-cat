@@ -7,7 +7,7 @@ using UnityEngine.Rendering.Universal;
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(CapsuleCollider))]
 [RequireComponent(typeof(Animator))]
-class PlayerController : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
     #region Variables
 
