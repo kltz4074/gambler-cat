@@ -1,10 +1,10 @@
-using System;
 using UnityEngine;
 
 public class GunItem : ItemBase
 {
     [Space]
     [SerializeField] private GunItemData gunData = null;
+    [SerializeField] private InspectingGunBase inspectingGunBase = null;
     [SerializeField] private Recoil recoil = null;
     [SerializeField] private Transform muzzle = null;
     [SerializeField] private Animator animator = null;
@@ -22,6 +22,12 @@ public class GunItem : ItemBase
         ShootBullet();
     }
 
+    public override void OnDrop()
+    {
+        base.OnDrop();
+        inspectingGunBase.EndInspecting();
+    }
+
     public override void OnItemUpdate()
     {
         GetComponent<Renderer>().material.color = Color.Lerp(Color.red, Color.blue, Mathf.PingPong(Time.time, 1));
@@ -32,7 +38,7 @@ public class GunItem : ItemBase
         if (!canShoot)
             return;
         
-        //recoil.Fire();
+        recoil?.Fire();
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData, gunData.projectileSpeed);

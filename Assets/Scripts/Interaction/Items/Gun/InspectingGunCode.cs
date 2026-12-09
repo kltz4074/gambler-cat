@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class InspectingGunCode : InspectingGunBase
 {
@@ -8,6 +7,8 @@ public class InspectingGunCode : InspectingGunBase
     
     protected override void StartInspecting()
     {
+        base.StartInspecting();
+        
         crankLever.enabled = true;
         crankLever.OnNewAngleAdded += CrankLever_OnOnNewAngleAdded;
 
@@ -16,8 +17,10 @@ public class InspectingGunCode : InspectingGunBase
         Cursor.lockState = CursorLockMode.None;
     }
 
-    protected override void EndInspecting()
+    public override void EndInspecting()
     {
+        base.EndInspecting();
+        
         crankLever.OnNewAngleAdded -= CrankLever_OnOnNewAngleAdded;
         crankLever.enabled = false;
         

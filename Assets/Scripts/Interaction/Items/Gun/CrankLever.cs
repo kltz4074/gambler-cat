@@ -50,6 +50,8 @@ public class CrankLever : MonoBehaviour
             inputActionMouseClickBackup.started += OnInputActionStarted;
             inputActionMouseClick.action.canceled += OnInputActionCanceled;
         }
+
+        isDragging = false;
     }
 
     private void OnDisable()
@@ -64,6 +66,8 @@ public class CrankLever : MonoBehaviour
             inputActionMouseClickBackup.started -= OnInputActionStarted;
             inputActionMouseClickBackup.canceled -= OnInputActionCanceled;
         }
+        
+        isDragging = false;
     }
 
     private void OnInputActionStarted(InputAction.CallbackContext context) => TryGrabbing();

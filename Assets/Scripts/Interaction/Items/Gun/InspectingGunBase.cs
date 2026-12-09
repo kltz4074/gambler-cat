@@ -32,21 +32,22 @@ public abstract class InspectingGunBase : MonoBehaviour
     private void OnInputActionPerformed(InputAction.CallbackContext context)
     {
         if (!isInspecting && gunItem.Grabbed)
-        {
-            isInspecting = true;
-            gunItem.canShoot = false;
             StartInspecting();
-            animator.SetBool("IsInspecting", true);
-        }
         else if (isInspecting && gunItem.Grabbed)
-        {
-            isInspecting = false;
-            gunItem.canShoot = true;
             EndInspecting();
-            animator.SetBool("IsInspecting", false);
-        }
     }
 
-    protected abstract void StartInspecting();
-    protected abstract void EndInspecting();
+    protected virtual void StartInspecting()
+    {
+        isInspecting = true;
+        gunItem.canShoot = false;
+        animator.SetBool("IsInspecting", true);
+    }
+
+    public virtual void EndInspecting()
+    {
+        isInspecting = false;
+        gunItem.canShoot = true;
+        animator.SetBool("IsInspecting", false);
+    }
 }
