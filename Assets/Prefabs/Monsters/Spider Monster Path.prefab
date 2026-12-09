@@ -367,7 +367,8 @@ GameObject:
   - component: {fileID: 3716295625655343749}
   - component: {fileID: 4029456995936417921}
   - component: {fileID: 6075305458865334366}
-  m_Layer: 0
+  - component: {fileID: 4459367595614304216}
+  m_Layer: 12
   m_Name: Spider Monster Test
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -503,6 +504,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e72733685d3115f4493c9526e1cb2ca8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpiderMonster
+  monsterScript: {fileID: 0}
   agent: {fileID: 4029456995936417921}
   movePoints:
   - {fileID: 2903170176061104231}
@@ -523,10 +525,24 @@ MonoBehaviour:
   canDetect: 1
   detectSpeed: 0.1
   moveSpeed: 3
+  angularSpeed: 200
   hasWaitTime: 0
   waitTime: 1
   hasFollowLimit: 1
   followLimit: 4
+--- !u!114 &4459367595614304216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4738901496868968196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73a1d9b18108e45448e6367f46fc2ffc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Monster
+  enableAttack: 0
 --- !u!1 &4933219633925602876
 GameObject:
   m_ObjectHideFlags: 0

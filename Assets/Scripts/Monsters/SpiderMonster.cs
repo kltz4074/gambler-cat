@@ -5,6 +5,7 @@ using UnityEngine.AI;
 
 public class SpiderMonster : MonoBehaviour
 {
+    public Monster monsterScript;
     public NavMeshAgent agent;
 
     public Transform[] movePoints;
@@ -24,6 +25,7 @@ public class SpiderMonster : MonoBehaviour
 
     //Stats
     public float moveSpeed;
+    public float angularSpeed;
     public bool hasWaitTime;
     public float waitTime;
 
@@ -36,15 +38,30 @@ public class SpiderMonster : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        monsterScript = GetComponent<Monster>();
+
         //Default values
         followCounter = 0.0f;
         currentMovePoint = 0;
         detectCounter = 0.0f;
+
         agent.speed = moveSpeed;
+        agent.angularSpeed = angularSpeed;
     }
 
     private void Update()
     {
+        //Attack on sound
+        if (monsterScript.enableAttack)
+        {
+            monsterScript.enableAttack = false;
+            //Move to player
+            agent.isStopped = false;
+            agent.SetDestination(playerTransform.position);
+
+        }
+
+        //If can detect
         if (canDetect)
         {
             //Count time in seconds
