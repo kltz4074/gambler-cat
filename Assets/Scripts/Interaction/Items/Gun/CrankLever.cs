@@ -7,7 +7,6 @@ public class CrankLever : MonoBehaviour
     public event Action<float> OnNewAngleAdded = null;
     
     [SerializeField] private Transform pivot = null;
-    [SerializeField] private Transform handle = null;
     [SerializeField] private LayerMask handleMask = 0;
     
     /// <summary>
@@ -28,7 +27,8 @@ public class CrankLever : MonoBehaviour
     
     private Camera cam = null;
     private bool isDragging = false;
-    private Vector3 prevPlanePoint = Vector3.zero;    
+    private Vector2 prevCursorPos = Vector2.zero;    
+            
     private void Awake()
     {
         cam = Camera.main;
@@ -48,7 +48,7 @@ public class CrankLever : MonoBehaviour
         else
         {
             inputActionMouseClickBackup.started += OnInputActionStarted;
-            inputActionMouseClick.action.canceled += OnInputActionCanceled;
+            inputActionMouseClickBackup.canceled += OnInputActionCanceled;
         }
 
         isDragging = false;
@@ -85,15 +85,17 @@ public class CrankLever : MonoBehaviour
 
     Vector2 camPos = GetCursorPos();
     Ray ray = cam.ScreenPointToRay(camPos);
+    
+    Physics.SyncTransforms();
+    
     if (!Physics.Raycast(ray, out RaycastHit hit, 10000f, handleMask))
         return;
 
-    // Need a valid point on the rotation plane to start from
-    if (!TryGetPlanePoint(camPos, out Vector3 planePoint))
-        return;
+    // if (!TryGetPlanePoint(camPos, out Vector3 planePoint))
+    //     return;
 
     isDragging = true;
-    prevPlanePoint = planePoint;
+    prevCursorPos = camPos;
 }
 
 private void StopDragging()
@@ -111,17 +113,21 @@ private void Drag()
 
     Vector2 newCursorPos = GetCursorPos();
 
-    if (!TryGetPlanePoint(newCursorPos, out Vector3 newPlanePoint))
+    if (!TryGetPlanePoint(prevCursorPos, out Vector3 prevPoint) ||
+        !TryGetPlanePoint(newCursorPos, out Vector3 newPoint))
+    {
+        prevCursorPos = newCursorPos;
         return;
+    }
 
     Vector3 axis = pivot.right;
-    Vector3 a = prevPlanePoint - pivot.position;
-    Vector3 b = newPlanePoint - pivot.position;
+    Vector3 a = prevPoint - pivot.position;
+    Vector3 b = newPoint - pivot.position;
     
     if (a.sqrMagnitude < minPivotDistance * minPivotDistance ||
         b.sqrMagnitude < minPivotDistance * minPivotDistance)
     {
-        prevPlanePoint = newPlanePoint;
+        prevCursorPos = newCursorPos;
         return;
     }
 
@@ -130,7 +136,7 @@ private void Drag()
     delta = Mathf.Clamp(delta, -maxStep, maxStep);
 
     pivot.Rotate(Vector3.right, delta, Space.Self);
-    prevPlanePoint = newPlanePoint;
+    prevCursorPos = newCursorPos;
 
     OnNewAngleAdded?.Invoke(delta);
 }
