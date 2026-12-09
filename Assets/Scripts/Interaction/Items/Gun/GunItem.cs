@@ -6,6 +6,9 @@ public class GunItem : ItemBase
     [Space]
     [SerializeField] private GunItemData gunData = null;
     [SerializeField] private Transform muzzle = null;
+    [SerializeField] private Animator animator = null;
+
+    [HideInInspector] public bool canShoot = true;
 
     private void Awake()
     {
@@ -25,9 +28,13 @@ public class GunItem : ItemBase
 
     private void ShootBullet()
     {
+        if (!canShoot)
+            return;
+        
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData, gunData.projectileSpeed);
+        animator.SetTrigger("Shoot");
     }
     
 }
