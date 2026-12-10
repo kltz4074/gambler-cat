@@ -13,6 +13,8 @@ public class GunBullet : MonoBehaviour
     [SerializeField] private LayerMask propsMask;
     [SerializeField] private LayerMask wallsMask;
     [SerializeField] private string spentBulletLayerName;
+
+    private float damage = 0;
     
     //Movement
     private float speed = 0;
@@ -43,6 +45,7 @@ public class GunBullet : MonoBehaviour
 
     public void InitializeBullet(ChargedBulletData bulletData, float bulletSpeed)
     {
+        damage = bulletData.damage;
         speed = bulletSpeed;
         collider.radius *= bulletData.projectileRadiusMultiplier;
         isPiercing = bulletData.isPiercing;
@@ -63,7 +66,7 @@ public class GunBullet : MonoBehaviour
         if ((1 & otherLayer) != 0 || (wallsMask.value & otherLayer) != 0)
         {
             if ((wallsMask.value & otherLayer) != 0 && canDestroyWalls)
-                Destroy(other.gameObject); //Maybe implement interface
+                Destroy(other.gameObject); //Maybe implement interface instead of layermask
             
             StopBullet();
             return;
@@ -73,7 +76,7 @@ public class GunBullet : MonoBehaviour
         if ((enemyMask.value & otherLayer) != 0 && !hitEnemies.Contains(other.gameObject))
         {
             hitEnemies.Add(other.gameObject);
-            Destroy(other.gameObject); //Replace with method to take damage
+            other.GetComponent<IDamageable>()?.TakeDamage(damage);
             if (!isPiercing) 
                 StopBullet();
             

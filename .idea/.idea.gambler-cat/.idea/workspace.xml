@@ -12,10 +12,9 @@
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/System/Interactables/IItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/System/Interactables/IItem.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Monsters/SpiderMonster.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Monsters/SpiderMonster.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunBullet.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunBullet.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,61 +42,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.251047995665416E-12" />
-      <entry key="MS500" value="0.004175779025911707" />
-      <entry key="S2" value="0.3570154667550959" />
-      <entry key="S5" value="1.345177845160942" />
-      <entry key="S10" value="2.408982219778252" />
-      <entry key="S30" value="4.35965394681625" />
-      <entry key="S60" value="8.828823391708585" />
-      <entry key="M2" value="25.31773860212765" />
-      <entry key="M5" value="68.4899843716652" />
-      <entry key="M10" value="103.00128863448082" />
-      <entry key="M15" value="120.17869184473247" />
-      <entry key="M30" value="147.7782994430024" />
-      <entry key="H1" value="189.3670818294313" />
-      <entry key="H2" value="281.2952362777286" />
-      <entry key="H4" value="508.98756802472093" />
-      <entry key="D1" value="1476.22473909504" />
-      <entry key="W1" value="1890.108733042379" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000293761687427" />
+      <entry key="S2" value="1.2407740677475938" />
+      <entry key="S5" value="2.994324338634455" />
+      <entry key="S10" value="5.991663255605513" />
+      <entry key="S30" value="12.510343946182436" />
+      <entry key="S60" value="17.63696055955063" />
+      <entry key="M2" value="25.22035716759707" />
+      <entry key="M5" value="37.276504143600185" />
+      <entry key="M10" value="60.26315253029634" />
+      <entry key="M15" value="87.8777473726047" />
+      <entry key="M30" value="154.0373035018768" />
+      <entry key="H1" value="234.0930494745577" />
+      <entry key="H2" value="350.0495739483143" />
+      <entry key="H4" value="587.5274723855531" />
+      <entry key="D1" value="1584.9208617544352" />
+      <entry key="W1" value="2019.50318069584" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000001473535" />
-      <entry key="MS500" value="1.010806176920486" />
-      <entry key="S2" value="1.3258023640620578" />
-      <entry key="S5" value="1.7386318630227289" />
-      <entry key="S10" value="2.118070563239748" />
-      <entry key="S30" value="2.6974087517892458" />
-      <entry key="S60" value="3.4813162843589587" />
-      <entry key="M2" value="5.70007809632679" />
-      <entry key="M5" value="11.556335412336013" />
-      <entry key="M10" value="16.937473665001505" />
-      <entry key="M15" value="20.313908475990445" />
-      <entry key="M30" value="27.334558960357928" />
-      <entry key="H1" value="39.06366905067884" />
-      <entry key="H2" value="63.70605007903303" />
-      <entry key="H4" value="121.09161583919133" />
-      <entry key="D1" value="355.6876573227237" />
-      <entry key="W1" value="454.32695472153983" />
+      <entry key="MS100" value="2.798600792851697E-18" />
+      <entry key="MS500" value="3.0859450645820456E-4" />
+      <entry key="S2" value="0.13254017234970764" />
+      <entry key="S5" value="0.4490201528921163" />
+      <entry key="S10" value="0.7796541659428237" />
+      <entry key="S30" value="2.0932075597993567" />
+      <entry key="S60" value="3.334792465736758" />
+      <entry key="M2" value="4.708853280952518" />
+      <entry key="M5" value="6.507253842230635" />
+      <entry key="M10" value="9.761740507955482" />
+      <entry key="M15" value="13.871726671437097" />
+      <entry key="M30" value="24.924628437367108" />
+      <entry key="H1" value="41.13558035499764" />
+      <entry key="H2" value="68.59053531368805" />
+      <entry key="H4" value="126.85538801468499" />
+      <entry key="D1" value="367.7607108022479" />
+      <entry key="W1" value="471.2442255292359" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.7962779664526157E-7" />
-      <entry key="MS500" value="0.054991417348260414" />
-      <entry key="S2" value="1.012879249753996" />
-      <entry key="S5" value="2.628594468468344" />
-      <entry key="S10" value="4.196756542192886" />
-      <entry key="S30" value="6.8716047451308" />
-      <entry key="S60" value="12.172615237081814" />
-      <entry key="M2" value="30.891476487348072" />
-      <entry key="M5" value="79.93653617385394" />
-      <entry key="M10" value="119.85771924281075" />
-      <entry key="M15" value="140.42827109402722" />
-      <entry key="M30" value="175.07126160484682" />
-      <entry key="H1" value="228.40324126177552" />
-      <entry key="H2" value="344.98012594039085" />
-      <entry key="H4" value="630.0588427044353" />
-      <entry key="D1" value="1831.901696500321" />
-      <entry key="W1" value="2344.433701791279" />
+      <entry key="MS100" value="6.725495092020322E-5" />
+      <entry key="MS500" value="0.14647846224827013" />
+      <entry key="S2" value="0.9348247825424776" />
+      <entry key="S5" value="3.1547929118820504" />
+      <entry key="S10" value="6.547779941990832" />
+      <entry key="S30" value="14.435936036975678" />
+      <entry key="S60" value="20.846122405639427" />
+      <entry key="M2" value="29.842544635794464" />
+      <entry key="M5" value="43.73611513932799" />
+      <entry key="M10" value="69.98766878396975" />
+      <entry key="M15" value="101.7129008496869" />
+      <entry key="M30" value="178.92808217101646" />
+      <entry key="H1" value="275.20127787923496" />
+      <entry key="H2" value="418.6179030602676" />
+      <entry key="H4" value="714.3618898097257" />
+      <entry key="D1" value="1952.6706060802394" />
+      <entry key="W1" value="2490.745361549339" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -150,11 +149,11 @@
       <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="32396">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" value="32396" />
+      <option name="pid" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -177,6 +176,7 @@
       <workItem from="1796648102564" duration="12608000" />
       <workItem from="1796663670473" duration="707000" />
       <workItem from="1796818048034" duration="26279000" />
+      <workItem from="1796909512073" duration="2210000" />
     </task>
     <servers />
   </component>
