@@ -76,7 +76,7 @@ public class GunBullet : MonoBehaviour
         if ((enemyMask.value & otherLayer) != 0 && !hitEnemies.Contains(other.gameObject))
         {
             hitEnemies.Add(other.gameObject);
-            other.GetComponent<IDamageable>()?.TakeDamage(damage);
+            other.GetComponent<HealthManager>()?.TakeDamage(damage);
             if (!isPiercing) 
                 StopBullet();
             

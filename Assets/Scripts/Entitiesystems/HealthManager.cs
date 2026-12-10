@@ -1,16 +1,16 @@
 using System;
 using UnityEngine;
 
-public abstract class IDamageable : MonoBehaviour
+public class HealthManager : MonoBehaviour
 {
     public event Action<float, float> OnHealed;
     public event Action<float, float> OnDamaged;
     public event Action OnDeath;
     
-    [SerializeField] protected float MaxHealth = 20f;
+    [SerializeField] private float MaxHealth = 20f;
 
-    protected float currentHealth = 0;
-    protected bool isDead = false;
+    private float currentHealth = 0;
+    private bool isDead = false;
 
     private void Awake()
     {
