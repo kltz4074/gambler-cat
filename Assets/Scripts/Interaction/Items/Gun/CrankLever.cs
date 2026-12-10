@@ -12,7 +12,7 @@ public class CrankLever : MonoBehaviour
     /// <summary>
     /// The max angle per seconds the crank can rotate
     /// </summary>
-    [SerializeField] private float maxRotationRate = 10f;
+    [SerializeField] private float maxRotationRate = 360f;
     
     [SerializeField] private InputActionAsset inputActionAsset = null;
     [SerializeField] private InputActionReference inputActionMouseClick = null;
@@ -23,11 +23,17 @@ public class CrankLever : MonoBehaviour
     /// <summary>
     /// If the mouse is too close to the pivot, the rotation becomes unstable
     /// </summary>
-    [SerializeField] private float minPivotDistance = 30;
+    [SerializeField] private float minPivotDistance = 0.025f;
+
+    [SerializeField] private Vector3 localAxis = Vector3.up;
+    
+    [SerializeField] private float maxCursorOffset = 360f;
     
     private Camera cam = null;
     private bool isDragging = false;
-    private Vector2 prevCursorPos = Vector2.zero;    
+    private Vector2 prevCursorPos = Vector2.zero;
+    
+    private Vector3 AxisWorld => pivot.TransformDirection(localAxis.normalized);
             
     private void Awake()
     {
@@ -79,90 +85,90 @@ public class CrankLever : MonoBehaviour
     }
 
     private void TryGrabbing()
-{
-    if (isDragging)
-        return;
-
-    Vector2 camPos = GetCursorPos();
-    Ray ray = cam.ScreenPointToRay(camPos);
-    
-    Physics.SyncTransforms();
-    
-    if (!Physics.Raycast(ray, out RaycastHit hit, 10000f, handleMask))
-        return;
-
-    // if (!TryGetPlanePoint(camPos, out Vector3 planePoint))
-    //     return;
-
-    isDragging = true;
-    prevCursorPos = camPos;
-}
-
-private void StopDragging()
-{
-    if (!isDragging)
-        return;
-
-    isDragging = false;
-}
-
-private void Drag()
-{
-    if (!isDragging)
-        return;
-
-    Vector2 newCursorPos = GetCursorPos();
-
-    if (!TryGetPlanePoint(prevCursorPos, out Vector3 prevPoint) ||
-        !TryGetPlanePoint(newCursorPos, out Vector3 newPoint))
     {
+        if (isDragging)
+            return;
+
+        Vector2 camPos = GetCursorPos();
+        Ray ray = cam.ScreenPointToRay(camPos);
+        
+        Physics.SyncTransforms();
+        
+        if (!Physics.Raycast(ray, out RaycastHit hit, 10000f, handleMask))
+            return;
+
+        // if (!TryGetPlanePoint(camPos, out Vector3 planePoint))
+        //     return;
+
+        isDragging = true;
+        prevCursorPos = camPos;
+    }
+
+    private void StopDragging()
+    {
+        if (!isDragging)
+            return;
+
+        isDragging = false;
+    }
+
+    private void Drag()
+    {
+        if (!isDragging)
+            return;
+
+        Vector2 newCursorPos = GetCursorPos();
+
+        if (!TryGetPlanePoint(prevCursorPos, out Vector3 prevPoint) ||
+            !TryGetPlanePoint(newCursorPos, out Vector3 newPoint))
+        {
+            prevCursorPos = newCursorPos;
+            return;
+        }
+
+        Vector3 a = prevPoint - pivot.position;
+        Vector3 b = newPoint - pivot.position;
+        
+        if (a.sqrMagnitude < minPivotDistance * minPivotDistance ||
+            b.sqrMagnitude < minPivotDistance * minPivotDistance)
+        {
+            prevCursorPos = newCursorPos;
+            return;
+        }
+
+        float cursorDelta = Vector3.SignedAngle(a, b, AxisWorld);
         prevCursorPos = newCursorPos;
-        return;
+
+        if (cursorDelta <= 0f)
+            return;
+
+        float step = Mathf.Min(cursorDelta, maxRotationRate * Time.deltaTime);
+        pivot.Rotate(localAxis, step, Space.Self);
+        OnNewAngleAdded?.Invoke(step);
     }
 
-    Vector3 axis = pivot.right;
-    Vector3 a = prevPoint - pivot.position;
-    Vector3 b = newPoint - pivot.position;
-    
-    if (a.sqrMagnitude < minPivotDistance * minPivotDistance ||
-        b.sqrMagnitude < minPivotDistance * minPivotDistance)
+    private bool TryGetPlanePoint(Vector2 cursorPos, out Vector3 point)
     {
-        prevCursorPos = newCursorPos;
-        return;
+        Plane plane = new Plane(AxisWorld, pivot.position);
+        Ray ray = cam.ScreenPointToRay(cursorPos);
+        if (plane.Raycast(ray, out float enter))
+        {
+            point = ray.GetPoint(enter);
+            return true;
+        }
+        point = default;
+        return false;
     }
 
-    float delta = Vector3.SignedAngle(a, b, axis);
-    float maxStep = maxRotationRate * Time.deltaTime;
-    delta = Mathf.Clamp(delta, -maxStep, maxStep);
-
-    pivot.Rotate(Vector3.right, delta, Space.Self);
-    prevCursorPos = newCursorPos;
-
-    OnNewAngleAdded?.Invoke(delta);
-}
-
-private bool TryGetPlanePoint(Vector2 cursorPos, out Vector3 point)
-{
-    Plane plane = new Plane(pivot.right, pivot.position);
-    Ray ray = cam.ScreenPointToRay(cursorPos);
-    if (plane.Raycast(ray, out float enter))
+    private Vector2 GetCursorPos()
     {
-        point = ray.GetPoint(enter);
-        return true;
+        Vector2 mousePos = inputActionMousePosition ?
+            inputActionMousePosition.action.ReadValue<Vector2>() :
+            inputActionMousePositionBackup.ReadValue<Vector2>();
+
+        RenderTexture rt = cam.targetTexture;
+        return new Vector2(
+            mousePos.x / Screen.width  * rt.width,
+            mousePos.y / Screen.height * rt.height);
     }
-    point = default;
-    return false;
-}
-
-private Vector2 GetCursorPos()
-{
-    Vector2 mousePos = inputActionMousePosition ?
-        inputActionMousePosition.action.ReadValue<Vector2>() :
-        inputActionMousePositionBackup.ReadValue<Vector2>();
-
-    RenderTexture rt = cam.targetTexture;
-    return new Vector2(
-        mousePos.x / Screen.width  * rt.width,
-        mousePos.y / Screen.height * rt.height);
-}
 }
