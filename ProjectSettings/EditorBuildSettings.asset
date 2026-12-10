@@ -6,11 +6,11 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Menu.unity
-    guid: da3480887b54e5041b5b15f9b2c24c6d
+    path: Assets/Scenes/Office-Menu.unity
+    guid: bedaf246296f3e748ba8b0a067588909
   - enabled: 1
-    path: Assets/Scenes/Llama Office.unity
-    guid: 4748c576bbff31643bfde3251fea7ffe
+    path: Assets/Scenes/Main-Office.unity
+    guid: ea145ecd68ae7a24fbdda0993df7f783
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

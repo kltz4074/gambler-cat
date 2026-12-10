@@ -15,8 +15,8 @@ MonoBehaviour:
   itemName: Gun
   description: 
   isCustomPlaceable: 1
-  InHandPos: {x: 0.25, y: -0.12}
-  InHandRot: {x: 0, y: -86.45, z: 0}
+  InHandPos: {x: 0.25, y: -0.16}
+  InHandRot: {x: 2.38, y: -363.4, z: 0}
   holdDistance: 0.5
   throwForce: 2
   RotationSpeed: 40

@@ -6,11 +6,11 @@ public class LoadingScreen : MonoBehaviour
     [SerializeField]
     private Animator animator;
 
-    public string sceneName;
+    public int sceneID;
 
     public void LoadScene()
     {
-        SceneManager.LoadScene(sceneName);
+        SceneManager.LoadScene(sceneID);
     }
 
     public void FadeIn()
