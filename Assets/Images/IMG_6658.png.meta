@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: d43ff8ffb7c3a3a499d6a1a818ab5ef0
+guid: 82060a5ddfea7724ca1bac9a200fb9a5
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -97,57 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: logo_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 100
-        width: 1554
-        height: 390
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2c3a63e0fce137f4b81f4dcbe0f3d9e8
-      internalID: -1829593252
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: logo_1
+      name: IMG_6658_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1554
-        height: 626
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: c85acf130d8a4b041ae3414bfe626b77
-      internalID: -219814218
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: logo_2
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1554
-        height: 626
+        width: 1567
+        height: 633
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,8 +112,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dbc0a0934c25a9346807853a18cd1cb1
-      internalID: 1976510002
+      spriteID: d9815e857e3f9e04c97dfd0d302395ca
+      internalID: -2041195823
       vertices: []
       indices: 
       edges: []
@@ -166,7 +122,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ba722ec2e63ab3849ac645758cd815a9
+    spriteID: bd86f37d0ba9bf04ab782454c430d44c
     internalID: 0
     vertices: []
     indices: 
@@ -176,9 +132,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      logo_0: -1829593252
-      logo_1: -219814218
-      logo_2: 1976510002
+      IMG_6658_0: -2041195823
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
