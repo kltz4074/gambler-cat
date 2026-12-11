@@ -906,7 +906,7 @@ MonoBehaviour:
   minPivotDistance: 0.025
   localAxis: {x: 0, y: 1, z: 0}
   audioSource: {fileID: 4680183637768268373}
-  crankLeverSound: {fileID: 8300000, guid: 590e546f22af3c34180f487773b501e9, type: 3}
+  crankLeverSound: {fileID: 8300000, guid: fc7ac2a15dd34344cb54a281552a5b7e, type: 3}
 --- !u!4 &3690662563181676092 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1450952579902540262, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}

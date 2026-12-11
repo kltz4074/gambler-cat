@@ -1,7 +1,5 @@
-using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.Audio;
 
 public class GameManager : MonoBehaviour
 {
@@ -16,13 +14,6 @@ public class GameManager : MonoBehaviour
     private bool sceneLoading;
 
     public GameObject testSoundPrefab;
-
-
-    [ContextMenu("Kill Player")]
-    void Kill()
-    {
-        playerController.GetComponent<HealthManager>().TakeDamage(600);
-    }
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

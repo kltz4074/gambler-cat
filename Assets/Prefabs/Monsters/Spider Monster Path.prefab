@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6188841021253605092}
   - component: {fileID: 5725813978413635143}
   - component: {fileID: 5012746827330862094}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Monster Camera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -243,7 +243,7 @@ GameObject:
   - component: {fileID: 65557098312289802}
   - component: {fileID: 7036475515481264715}
   - component: {fileID: 1544454907519862199}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Eyes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -368,7 +368,8 @@ GameObject:
   - component: {fileID: 4029456995936417921}
   - component: {fileID: 6075305458865334366}
   - component: {fileID: 4459367595614304216}
-  m_Layer: 12
+  - component: {fileID: 6851032916050168632}
+  m_Layer: 13
   m_Name: Spider Monster Test
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -504,7 +505,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e72733685d3115f4493c9526e1cb2ca8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpiderMonster
-  monsterScript: {fileID: 0}
+  monsterScript: {fileID: 4459367595614304216}
   agent: {fileID: 4029456995936417921}
   movePoints:
   - {fileID: 2903170176061104231}
@@ -542,7 +543,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73a1d9b18108e45448e6367f46fc2ffc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Monster
+  healthManager: {fileID: 6851032916050168632}
   enableAttack: 0
+--- !u!114 &6851032916050168632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4738901496868968196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d6a5d04c5eaecc4f8730cb1e21565be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthManager
+  MaxHealth: 20
 --- !u!1 &4933219633925602876
 GameObject:
   m_ObjectHideFlags: 0
