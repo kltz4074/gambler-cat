@@ -6,9 +6,11 @@ public class GunItem : ItemBase
     [Space]
     [SerializeField] private GunItemData gunData = null;
     [SerializeField] private InspectingGunBase inspectingGunBase = null;
-    [SerializeField] private Recoil recoil = null;
     [SerializeField] private Transform muzzle = null;
     [SerializeField] private Animator animator = null;
+    
+    [SerializeField] private SkinnedMeshRenderer rotationBar = null;
+    [SerializeField] private SkinnedMeshRenderer chargeBar = null;
     
     [HideInInspector] public bool canShoot = true;
     private float bulletsInterval = 0;
@@ -16,8 +18,27 @@ public class GunItem : ItemBase
 
     private void Awake()
     {
+        gunData.OnNewRotation += GunData_OnNewRotation;
+        gunData.OnNewCharge += GunData_OnNewCharge;
+        
         gunData.Initialize();
         bulletsInterval = 1f / gunData.FireRate;
+    }
+
+    private void OnDestroy()
+    {
+        gunData.OnNewRotation -= GunData_OnNewRotation;
+        gunData.OnNewCharge -= GunData_OnNewCharge;
+    }
+
+    private void GunData_OnNewRotation(float obj)
+    {
+        rotationBar.SetBlendShapeWeight(0, obj * 100 / 6);
+    }
+    
+    private void GunData_OnNewCharge(int obj)
+    {
+        chargeBar.SetBlendShapeWeight(0, obj * (100f / gunData.maxChargeBullet));
     }
 
     public override void OnHolding()
@@ -43,7 +64,6 @@ public class GunItem : ItemBase
             return;
         
         StartCoroutine(FireCooldownCoroutine());
-        recoil?.Fire();
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData, gunData.projectileSpeed);
