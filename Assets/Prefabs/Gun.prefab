@@ -451,8 +451,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 3.0427947, z: 4.4068336}
+  m_Center: {x: 1.9770797e-15, y: -0.63295627, z: 0.25814533}
 --- !u!54 &6057000460186387255
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -733,6 +733,18 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[2]'
       value: 
       objectReference: {fileID: 2100000, guid: 59d0330909e09c2419512bb37c21f27d, type: 2}
+    - target: {fileID: 8879528566716807029, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8879528566716807029, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8879528566716807029, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
