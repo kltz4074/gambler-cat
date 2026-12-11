@@ -13,8 +13,6 @@ public class GunItemData : ScriptableObject
     [field:SerializeField] public float FireRate { get; private set; } = 2f;
     [field:SerializeField] public GunBullet bulletPrefab { get; private set; }
     
-    [field:SerializeField] public float projectileSpeed { get; private set; } = 0;
-    
     [field:SerializeField] public List<ChargedBulletData> bulletsData { get; private set; } = new();
     
     [field:SerializeField] public int rotationsToGenerateOnCharge { get; private set; } = 6;

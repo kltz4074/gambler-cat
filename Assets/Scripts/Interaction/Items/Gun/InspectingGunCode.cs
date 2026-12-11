@@ -31,6 +31,6 @@ public class InspectingGunCode : InspectingGunBase
     
     private void CrankLever_OnOnNewAngleAdded(float angle)
     {
-        gunData.AddCharge(Mathf.Abs(angle) / 360f);
+        gunData.AddCharge((Mathf.Abs(angle) / 360f) * gunData.chargeRate);
     }
 }

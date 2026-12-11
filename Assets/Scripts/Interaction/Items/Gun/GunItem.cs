@@ -66,7 +66,7 @@ public class GunItem : ItemBase
         StartCoroutine(FireCooldownCoroutine());
         ChargedBulletData bulletData = gunData.Shoot();
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
-        bullet.InitializeBullet(bulletData, gunData.projectileSpeed);
+        bullet.InitializeBullet(bulletData);
         animator.SetTrigger("Shoot");
     }
 

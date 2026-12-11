@@ -13,14 +13,13 @@ TagManager:
   - Water
   - UI
   - Enemy
-  - DestroyableObject
+  - Props
   - SpentBullet
   - Player
   - Gun
   - Wall
   - CrankHandle
   - Monster
-  - 
   - 
   - 
   - 

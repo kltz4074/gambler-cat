@@ -12,19 +12,17 @@
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Models/Gun/Fire.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Models/Gun/Fire.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Models/Gun/InspectExit.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Models/Gun/InspectExit.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Models/Gun/InspectIdle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Models/Gun/InspectIdle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Models/Gun/InspectStart.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Models/Gun/InspectStart.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge1 2.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge1 2.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge1.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge1.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge6.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Data/Player/Gun/ChargedBulletData_Charge6.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/ChargedBulletData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunBullet.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunBullet.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/Recoil.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/Recoil.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Textures/RenderTextures/rendering.renderTexture" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,60 +52,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.0623512486077634E-123" />
-      <entry key="S2" value="2.1756370661118465E-31" />
-      <entry key="S5" value="1.3049239207018406E-12" />
-      <entry key="S10" value="3.310482597352563E-6" />
-      <entry key="S30" value="0.07664986051486898" />
-      <entry key="S60" value="1.1703156581957075" />
-      <entry key="M2" value="5.704991197397009" />
-      <entry key="M5" value="17.27296174380524" />
-      <entry key="M10" value="26.655964188419674" />
-      <entry key="M15" value="32.28688458507172" />
-      <entry key="M30" value="52.43049027625119" />
-      <entry key="H1" value="115.54019420004256" />
-      <entry key="H2" value="255.47057103199194" />
-      <entry key="H4" value="519.4690564843113" />
-      <entry key="D1" value="1699.2016929191404" />
-      <entry key="W1" value="2280.7054895396345" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="8.037646084229341E-299" />
+      <entry key="S10" value="2.251716364056553E-149" />
+      <entry key="S30" value="1.715350293441069E-49" />
+      <entry key="S60" value="1.704193747566139E-24" />
+      <entry key="M2" value="5.9314552404485446E-12" />
+      <entry key="M5" value="3.231566287755859E-4" />
+      <entry key="M10" value="0.17708990968900237" />
+      <entry key="M15" value="1.561588423985603" />
+      <entry key="M30" value="14.555064149581701" />
+      <entry key="H1" value="51.62030916825731" />
+      <entry key="H2" value="142.82954996302632" />
+      <entry key="H4" value="365.526133895295" />
+      <entry key="D1" value="1647.0775511761221" />
+      <entry key="W1" value="2380.0009960235175" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.000000000001401" />
-      <entry key="S10" value="1.0000016423312155" />
-      <entry key="S30" value="1.0238006029061009" />
-      <entry key="S60" value="1.3740157983648267" />
-      <entry key="M2" value="3.1082643975741133" />
-      <entry key="M5" value="8.238366100277847" />
-      <entry key="M10" value="12.476818807764134" />
-      <entry key="M15" value="14.802814478090598" />
-      <entry key="M30" value="21.208951808760816" />
-      <entry key="H1" value="37.42876536224382" />
-      <entry key="H2" value="70.36089191827102" />
-      <entry key="H4" value="132.54948967818817" />
-      <entry key="D1" value="414.1114716381651" />
-      <entry key="W1" value="552.2552981929886" />
+      <entry key="MS100" value="1.0000063712152056" />
+      <entry key="MS500" value="1.091378590525002" />
+      <entry key="S2" value="1.5498080746572755" />
+      <entry key="S5" value="1.7871988400733054" />
+      <entry key="S10" value="1.8872422668433382" />
+      <entry key="S30" value="1.9609056365701227" />
+      <entry key="S60" value="1.9802579438954435" />
+      <entry key="M2" value="1.9900797664335141" />
+      <entry key="M5" value="1.9961661195901894" />
+      <entry key="M10" value="2.0687543247015237" />
+      <entry key="M15" value="2.5844084103592024" />
+      <entry key="M30" value="7.084578822213325" />
+      <entry key="H1" value="19.203394708577193" />
+      <entry key="H2" value="45.42047138725273" />
+      <entry key="H4" value="102.42621488130904" />
+      <entry key="D1" value="413.60299402889603" />
+      <entry key="W1" value="589.0633969188228" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.020760715845257988" />
-      <entry key="MS500" value="0.4607320930993519" />
-      <entry key="S2" value="0.8238765016311628" />
-      <entry key="S5" value="0.9254327113628847" />
-      <entry key="S10" value="0.9619987249887942" />
-      <entry key="S30" value="1.0856032506525688" />
-      <entry key="S60" value="2.5223265497627128" />
-      <entry key="M2" value="8.767977955260815" />
-      <entry key="M5" value="25.454286462678397" />
-      <entry key="M10" value="39.08805938083076" />
-      <entry key="M15" value="47.053314889423504" />
-      <entry key="M30" value="73.6109867243414" />
-      <entry key="H1" value="152.94214938122934" />
-      <entry key="H2" value="325.8063194142993" />
-      <entry key="H4" value="651.9952727540236" />
-      <entry key="D1" value="2113.300718559742" />
-      <entry key="W1" value="2832.95838408213" />
+      <entry key="MS100" value="3.4288204974588734E-4" />
+      <entry key="MS500" value="0.20417053636553728" />
+      <entry key="S2" value="0.8640974248873591" />
+      <entry key="S5" value="1.3704362775703656" />
+      <entry key="S10" value="1.642984605175391" />
+      <entry key="S30" value="1.8698992121842775" />
+      <entry key="S60" value="1.933439151799409" />
+      <entry key="M2" value="1.9663319968580917" />
+      <entry key="M5" value="1.9869067110270178" />
+      <entry key="M10" value="2.24081736105805" />
+      <entry key="M15" value="4.141591290359084" />
+      <entry key="M30" value="21.632888527457986" />
+      <entry key="H1" value="70.81376571522583" />
+      <entry key="H2" value="188.23684642361223" />
+      <entry key="H4" value="467.93621798799313" />
+      <entry key="D1" value="2060.668531613231" />
+      <entry key="W1" value="2969.061893611049" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -189,7 +187,7 @@
       <workItem from="1796818048034" duration="26279000" />
       <workItem from="1796909512073" duration="4644000" />
       <workItem from="1796940554644" duration="3340000" />
-      <workItem from="1796996549455" duration="5767000" />
+      <workItem from="1796996549455" duration="11199000" />
     </task>
     <servers />
   </component>
