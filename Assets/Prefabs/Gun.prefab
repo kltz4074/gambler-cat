@@ -762,7 +762,7 @@ MonoBehaviour:
   rotationBar: {fileID: 8910057752044339134}
   chargeBar: {fileID: 1138963515467265625}
   audioSource: {fileID: 4757576615628394401}
-  shootClip: {fileID: 8300000, guid: 45ffe028cb5763e4497c817970935e93, type: 3}
+  shootClip: {fileID: 8300000, guid: d29ef5e0d2066144995c6577cb29a8a6, type: 3}
   canShoot: 1
 --- !u!114 &1958044583106557765
 MonoBehaviour:
@@ -1063,11 +1063,12 @@ MonoBehaviour:
   handleMask:
     serializedVersion: 2
     m_Bits: 4096
-  maxRotationRate: 1000
   inputActionAsset: {fileID: -944628639613478452, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   inputActionMouseClick: {fileID: 2800427705855388785, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   inputActionMousePosition: {fileID: 8495357326307948908, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   minPivotDistance: 0.025
+  maxAngleJump: 90
+  resumeAngle: 45
   localAxis: {x: 0, y: 1, z: 0}
   audioSourceCrank: {fileID: 1107632012756491118}
   audioSourceOneShot: {fileID: 4757576615628394401}
