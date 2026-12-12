@@ -15,11 +15,11 @@ public class LoadingScreen : MonoBehaviour
 
     public void FadeIn()
     {
-        animator.Play("LoadingScreen_FadeIn");
+        animator.SetTrigger("FadeIn");
     }
 
     public void FadeOut()
     {
-        animator.Play("LoadingScreen_FadeOut");
+        animator.SetTrigger("FadeOut");
     }
 }
