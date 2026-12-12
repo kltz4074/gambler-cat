@@ -7,6 +7,7 @@ public class SpiderMonster : MonoBehaviour
 {
     public Monster monsterScript;
     public NavMeshAgent agent;
+    public Animator animator;
 
     public Transform[] movePoints;
     private int currentMovePoint;
@@ -25,6 +26,9 @@ public class SpiderMonster : MonoBehaviour
 
     //Stats
     public float moveSpeed;
+    public float walkSpeed;
+    public float runSpeed;
+
     public float angularSpeed;
     public bool hasWaitTime;
     public float waitTime;
@@ -91,6 +95,16 @@ public class SpiderMonster : MonoBehaviour
                     agent.isStopped = false;
                     agent.SetDestination(playerTransform.position);
 
+                    if(moveSpeed!=runSpeed)
+                    {
+                        //Update speed in this script
+                        moveSpeed = runSpeed;
+                        //Enable running animation
+                        animator.SetFloat("moveSpeed", 1.0f);
+                        //Update agent speed
+                        agent.speed = moveSpeed;
+                    }
+
                     //If monster has a follow time limit
                     if (hasFollowLimit)
                     {
@@ -140,6 +154,13 @@ public class SpiderMonster : MonoBehaviour
         //Start moving to current point
         agent.SetDestination(movePoints[currentMovePoint].position);
 
+        //Update move speed in this script
+        moveSpeed = walkSpeed;
+        //Update agent speed
+        agent.speed = moveSpeed;
+        //Enable walking animation
+        animator.SetFloat("moveSpeed", 0.5f);
+
         while (true)
         {
             //If we reached a point
@@ -177,12 +198,17 @@ public class SpiderMonster : MonoBehaviour
 
                     //Stop moving
                     agent.isStopped = true;
+                    //Enable idle animation
+                    animator.SetFloat("moveSpeed", 0f);
 
                     //Wait some time
                     yield return new WaitForSeconds(2.0f);
 
                     //Start moving
                     agent.isStopped = false;
+                    //Enable walking animation
+                    animator.SetFloat("moveSpeed", 0.5f);
+
                 }
             }
           
