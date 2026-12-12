@@ -25,15 +25,18 @@ public class GunItemData : ScriptableObject
 
     public void Initialize()
     {
-        OnNewCharge?.Invoke(currentCharge = 1);
+        OnNewCharge?.Invoke(currentCharge = 0);
         OnNewRotation?.Invoke(currentRotationCount = 0);
     }
     
     public ChargedBulletData Shoot()
     {
         ChargedBulletData chargeData = bulletsData.LastOrDefault(x => x.startingCharge <= currentCharge);
+        if (chargeData == null)
+            return null;
+        
         OnShoot?.Invoke();
-        OnNewCharge?.Invoke(currentCharge = 1);
+        OnNewCharge?.Invoke(currentCharge = 0);
         return chargeData;
     }
 

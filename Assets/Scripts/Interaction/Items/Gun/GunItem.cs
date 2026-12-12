@@ -63,8 +63,11 @@ public class GunItem : ItemBase
         if (!canShoot || !bulletsIntervalResolved)
             return;
         
-        StartCoroutine(FireCooldownCoroutine());
         ChargedBulletData bulletData = gunData.Shoot();
+        if (bulletData == null)
+            return;
+        
+        StartCoroutine(FireCooldownCoroutine());
         GunBullet bullet = Instantiate(gunData.bulletPrefab, muzzle.position, Quaternion.LookRotation(muzzle.forward));
         bullet.InitializeBullet(bulletData);
         animator.SetTrigger("Shoot");
