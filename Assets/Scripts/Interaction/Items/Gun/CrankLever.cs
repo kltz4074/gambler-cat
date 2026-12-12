@@ -9,20 +9,26 @@ public class CrankLever : MonoBehaviour
     [SerializeField] private Transform pivot = null;
     [SerializeField] private LayerMask handleMask = 0;
     
-    /// <summary>
-    /// The max angle per seconds the crank can rotate
-    /// </summary>
-    [SerializeField] private float maxRotationRate = 360f;
-    
     [SerializeField] private InputActionAsset inputActionAsset = null;
     [SerializeField] private InputActionReference inputActionMouseClick = null;
     [SerializeField] private InputActionReference inputActionMousePosition = null;
     
     /// <summary>
-    /// If the mouse is too close to the pivot, the rotation becomes unstable
+    /// If the mouse is too close to the pivot the rotation becomes unstable
     /// </summary>
     [SerializeField] private float minPivotDistance = 0.025f;
+    
+    /// <summary>
+    /// Any single-frame angle larger than this is considered a teleport.
+    /// Meaning the cursor crossed the pivot and the player made an illegal move
+    /// </summary>
+    [SerializeField] private float maxAngleJump = 90f;
 
+    /// <summary>
+    /// If the cursor "teleported", it must come back within this angle of the handle to resume the rotation
+    /// </summary>
+    [SerializeField] private float resumeAngle = 45f;
+    
     [SerializeField] private Vector3 localAxis = Vector3.up;
     
     [SerializeField] private AudioSource audioSourceCrank = null;
@@ -38,6 +44,7 @@ public class CrankLever : MonoBehaviour
     private Camera cam = null;
     private bool isDragging = false;
     private Vector3 grabLocalPoint = Vector3.zero;
+    private bool cursorLost = false;
     
     //Audio helper
     private float previousDelta = 0;
@@ -110,6 +117,8 @@ public class CrankLever : MonoBehaviour
             return;
 
         isDragging = true;
+        cursorLost = false;
+        previousDelta = 0f;
         grabLocalPoint = pivot.InverseTransformPoint(hit.point);
     }
 
@@ -149,6 +158,25 @@ public class CrankLever : MonoBehaviour
 
         // Angle between the cursor and the handle
         float delta = Vector3.SignedAngle(handleDir, cursorDir, AxisWorld);
+        float absDelta = Mathf.Abs(delta);
+
+        if (cursorLost)
+        {
+            // Wait for cursor to come back within range wanted
+            if (absDelta > resumeAngle)
+            {
+                HandleIdle(previousDelta);
+                return;
+            }
+            cursorLost = false;
+        }
+        else if (absDelta > maxAngleJump)
+        {
+            // Cursor teleported
+            cursorLost = true;
+            HandleIdle(previousDelta);
+            return;
+        }
 
         // Ignore any rotation that is not clockwise or close to O
         if (delta <= 0.01f)
