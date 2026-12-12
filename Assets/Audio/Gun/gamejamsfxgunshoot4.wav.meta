@@ -1,9 +1,5 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Assets/Audio/brra sound.mp3.meta
-guid: e8fb0a7b345afcf4fb84dba95496f9be
-========
-guid: 1b8cf9529cea31043868588a47ec104b
->>>>>>>> main:Assets/Audio/Gun/crankj.ogg.meta
+guid: 45ffe028cb5763e4497c817970935e93
 AudioImporter:
   externalObjects: {}
   serializedVersion: 8

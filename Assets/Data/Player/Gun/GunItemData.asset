@@ -20,4 +20,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 52a8de38a72cf074694816eda86eb006, type: 2}
   <rotationsToGenerateOnCharge>k__BackingField: 6
   <maxChargeBullet>k__BackingField: 6
-  <chargeRate>k__BackingField: 1
+  <chargeRate>k__BackingField: 1.8

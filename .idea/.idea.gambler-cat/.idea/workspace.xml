@@ -12,7 +12,15 @@
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/System/InteractionSystem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/System/InteractionSystem.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Audio/Gun/crankj.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Audio/Gun/crankj.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Audio/Gun/gamejamsfxlevercrank8.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Audio/Gun/gamejamsfxlevercrank8.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemData.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemData.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItem.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,61 +50,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1811364869501361E-81" />
-      <entry key="S2" value="5.8699389999095586E-21" />
-      <entry key="S5" value="9.13875705582337E-9" />
-      <entry key="S10" value="1.5414776040302536E-4" />
-      <entry key="S30" value="0.16521859489753846" />
-      <entry key="S60" value="1.049060420624594" />
-      <entry key="M2" value="2.7602260183096785" />
-      <entry key="M5" value="6.0241789667012124" />
-      <entry key="M10" value="9.522103011681548" />
-      <entry key="M15" value="12.17015511901109" />
-      <entry key="M30" value="17.995928234622724" />
-      <entry key="H1" value="29.972427555466506" />
-      <entry key="H2" value="78.74632533964584" />
-      <entry key="H4" value="249.0530530475875" />
-      <entry key="D1" value="1544.791567287025" />
-      <entry key="W1" value="2384.0791649834564" />
+      <entry key="MS100" value="1.8585654364645419" />
+      <entry key="MS500" value="1.9956778600704577" />
+      <entry key="S2" value="3.502375898090901" />
+      <entry key="S5" value="5.447475757436751" />
+      <entry key="S10" value="6.5475059927878325" />
+      <entry key="S30" value="7.470336732140492" />
+      <entry key="S60" value="7.734843935614147" />
+      <entry key="M2" value="7.94878646281989" />
+      <entry key="M5" value="9.288171830021078" />
+      <entry key="M10" value="14.390778603731412" />
+      <entry key="M15" value="21.229363303959694" />
+      <entry key="M30" value="42.63554986966195" />
+      <entry key="H1" value="71.63777334395685" />
+      <entry key="H2" value="109.7400864134872" />
+      <entry key="H4" value="220.4636904726217" />
+      <entry key="D1" value="1474.7065301261912" />
+      <entry key="W1" value="2466.9032114933475" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.000000000942032" />
-      <entry key="S10" value="1.0000371189876487" />
-      <entry key="S30" value="1.0594166566334857" />
-      <entry key="S60" value="1.412203968746382" />
-      <entry key="M2" value="2.1420923709067488" />
-      <entry key="M5" value="3.796325361791996" />
-      <entry key="M10" value="6.19072746576726" />
-      <entry key="M15" value="8.346236688077902" />
-      <entry key="M30" value="13.13127798020898" />
-      <entry key="H1" value="19.989761106359328" />
-      <entry key="H2" value="37.07350090201005" />
-      <entry key="H4" value="84.11461698219192" />
-      <entry key="D1" value="404.36482532679287" />
-      <entry key="W1" value="606.8664446581633" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.696973535213931E-183" />
+      <entry key="S5" value="9.385047389897737E-74" />
+      <entry key="S10" value="3.1234578638239497E-37" />
+      <entry key="S30" value="1.044334899273055E-12" />
+      <entry key="S60" value="2.0091559968456737E-6" />
+      <entry key="M2" value="0.0033721500346775577" />
+      <entry key="M5" value="0.39588632529305146" />
+      <entry key="M10" value="2.377867790699728" />
+      <entry key="M15" value="4.786012228097209" />
+      <entry key="M30" value="11.148693987255811" />
+      <entry key="H1" value="19.26769886127372" />
+      <entry key="H2" value="31.775668507557956" />
+      <entry key="H4" value="65.67899138448439" />
+      <entry key="D1" value="385.31748411993823" />
+      <entry key="W1" value="628.1183154818256" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007866840234818113" />
-      <entry key="MS500" value="0.3794548132435135" />
-      <entry key="S2" value="0.7848560611493536" />
-      <entry key="S5" value="0.9076449824316898" />
-      <entry key="S10" value="0.9528846849817173" />
-      <entry key="S30" value="1.2030157913317898" />
-      <entry key="S60" value="2.434579017811868" />
-      <entry key="M2" value="4.8734368200150024" />
-      <entry key="M5" value="9.796853512927841" />
-      <entry key="M10" value="15.693297249654952" />
-      <entry key="M15" value="20.49876795100355" />
-      <entry key="M30" value="31.113102149455187" />
-      <entry key="H1" value="49.95130218010438" />
-      <entry key="H2" value="115.80932452714808" />
-      <entry key="H4" value="333.15482014054555" />
-      <entry key="D1" value="1949.1447838820245" />
-      <entry key="W1" value="2990.94305677755" />
+      <entry key="MS100" value="1.2516731483914971" />
+      <entry key="MS500" value="1.807124707463234" />
+      <entry key="S2" value="3.445562991717901" />
+      <entry key="S5" value="5.421593521443039" />
+      <entry key="S10" value="6.5337118453499095" />
+      <entry key="S30" value="7.465502274029229" />
+      <entry key="S60" value="7.7323029174669955" />
+      <entry key="M2" value="7.9502467835226565" />
+      <entry key="M5" value="9.67972161972647" />
+      <entry key="M10" value="16.759890145981586" />
+      <entry key="M15" value="26.00438008163578" />
+      <entry key="M30" value="53.771780296500104" />
+      <entry key="H1" value="90.89472375015143" />
+      <entry key="H2" value="141.5068473218445" />
+      <entry key="H4" value="286.1330160973226" />
+      <entry key="D1" value="1860.0131260642802" />
+      <entry key="W1" value="3095.018913541477" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -150,11 +158,11 @@
       <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="8604">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" />
+      <option name="pid" value="8604" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -180,7 +188,7 @@
       <workItem from="1796909512073" duration="4644000" />
       <workItem from="1796940554644" duration="3340000" />
       <workItem from="1796996549455" duration="18913000" />
-      <workItem from="1797077135741" duration="3742000" />
+      <workItem from="1797077135741" duration="10804000" />
     </task>
     <servers />
   </component>
