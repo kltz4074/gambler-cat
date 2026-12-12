@@ -26,6 +26,8 @@ public class SpiderMonster : MonoBehaviour
     private float detectCounter;
     public float detectSpeed;
 
+    private bool isColliding;
+
     //Stats
     public float moveSpeed;
     public float walkSpeed;
@@ -55,6 +57,7 @@ public class SpiderMonster : MonoBehaviour
         playerHealthManager = playerTransform.GetComponent<HealthManager>();
 
         //Default values
+        isColliding = false;
         isAttacking = false;
         attackCounter = attackCooldown;
         followCounter = 0.0f;
@@ -159,43 +162,88 @@ public class SpiderMonster : MonoBehaviour
 
     }
 
+    //On collision without physics
     private void OnTriggerEnter(Collider other)
     {
+        //If collider is player
         if (other.CompareTag("Player"))
         {
             Debug.Log("Spider Monster Enters Player");
+
+            //Stop idle coroutine if it is running
+            if (idleCoroutine != null)
+                StopCoroutine(idleCoroutine);
+
+            //Stop detecting player
             canDetect = false;
+
+            //Now monster is attacking
             isAttacking = true;
+
+            //Stop nav agent from moving
             agent.isStopped = true;
+
+            //Move speed 0 (monster is stationary)
             moveSpeed = 0;
+
+            //Update nav agent speed
             agent.speed = moveSpeed;
+
+            //Enable idle animation
             animator.SetFloat("moveSpeed", 0.0f);
         }
     }
 
+    //While collision without physics
     private void OnTriggerStay(Collider other)
     {
+        //If collider is player
         if (other.CompareTag("Player"))
         {
+            //Monster is now colliding
+            if (!isColliding)
+                isColliding = true;
+
             Debug.Log("Spider Monster Stays In Player");
+
+            //Attack logic
             attackCounter += Time.deltaTime;
             if(attackCounter > attackCooldown)
             {
+                //Rotate monster towards player
+                Vector3 lookAtPosition = new Vector3(other.transform.position.x, transform.position.y, other.transform.position.z);
+                transform.LookAt(lookAtPosition);
+
                 Debug.Log("Spider Attacks Player");
+
+                //Reset counter
                 attackCounter = 0.0f;
+
+                //Enable attack animation
                 animator.SetTrigger("AttackTrigger");
             }
         }
     }
 
+    //On exiting collider without phyisics
     private void OnTriggerExit(Collider other)
     {
+        //If collider is player
         if (other.CompareTag("Player"))
         {
             Debug.Log("Spider Monster Exits Player");
+
+            //Start detecting
             canDetect = true;
+
+            //Monster is NOT attacking now
             isAttacking = false;
+
+            //Enable nav agent movement
             agent.isStopped = false;
+
+            //Monster is not colliding anymore
+            isColliding = false;
         }
     }
 
@@ -278,7 +326,10 @@ public class SpiderMonster : MonoBehaviour
 
 
     private bool PlayerIsVisible()
-    {
+    {   
+        if (isColliding)
+            return true;
+
         //If player does exist
         if (playerTransform != null)
         {
