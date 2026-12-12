@@ -158,4 +158,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSoundEffect
   monsterLayer:
     serializedVersion: 2
-    m_Bits: 4096
+    m_Bits: 8192

@@ -11,10 +11,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main-Office.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main-Office.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,61 +41,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000038072198796" />
-      <entry key="S5" value="1.0208700772155095" />
-      <entry key="S10" value="1.3786417082327407" />
-      <entry key="S30" value="3.6412869038635685" />
-      <entry key="S60" value="5.311156688632509" />
-      <entry key="M2" value="7.043466678886168" />
-      <entry key="M5" value="13.384211435471688" />
-      <entry key="M10" value="21.597944593292603" />
-      <entry key="M15" value="27.30442669403019" />
-      <entry key="M30" value="43.79105332600533" />
-      <entry key="H1" value="80.83425096985862" />
-      <entry key="H2" value="141.64177483958076" />
-      <entry key="H4" value="260.2982144432811" />
-      <entry key="D1" value="1514.7918901923365" />
-      <entry key="W1" value="2579.086544564038" />
+      <entry key="MS100" value="6.935436363568728E-28" />
+      <entry key="MS500" value="3.7001110471410144E-6" />
+      <entry key="S2" value="0.043858491438721094" />
+      <entry key="S5" value="0.2863000865805359" />
+      <entry key="S10" value="0.535136022370497" />
+      <entry key="S30" value="0.9439591053732042" />
+      <entry key="S60" value="1.912705920316497" />
+      <entry key="M2" value="4.0232964410516034" />
+      <entry key="M5" value="10.585843899081985" />
+      <entry key="M10" value="19.287395437247007" />
+      <entry key="M15" value="25.43995678341287" />
+      <entry key="M30" value="42.43279576248437" />
+      <entry key="H1" value="79.62912301636912" />
+      <entry key="H2" value="140.69712259236263" />
+      <entry key="H4" value="259.5055427575537" />
+      <entry key="D1" value="1514.048504275709" />
+      <entry key="W1" value="2579.662300965831" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.366504103535074E-42" />
-      <entry key="MS500" value="6.170858433933446E-9" />
-      <entry key="S2" value="0.012694438445173312" />
-      <entry key="S5" value="0.259373302639668" />
-      <entry key="S10" value="0.7179178262483321" />
-      <entry key="S30" value="1.4203656331573353" />
-      <entry key="S60" value="1.6908485033596181" />
-      <entry key="M2" value="2.0062556090601023" />
-      <entry key="M5" value="3.34156841833832" />
-      <entry key="M10" value="4.914546264869649" />
-      <entry key="M15" value="5.991598304058919" />
-      <entry key="M30" value="9.703673179848897" />
-      <entry key="H1" value="19.4296381998209" />
-      <entry key="H2" value="37.02829232440037" />
-      <entry key="H4" value="72.54803462255842" />
-      <entry key="D1" value="395.37244691929436" />
-      <entry key="W1" value="657.2826085320524" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.00000000059183" />
+      <entry key="S10" value="1.000034293403657" />
+      <entry key="S30" value="1.0515361660856426" />
+      <entry key="S60" value="1.322077712555858" />
+      <entry key="M2" value="1.8756171351738256" />
+      <entry key="M5" value="3.3983996539123145" />
+      <entry key="M10" value="5.163600244648246" />
+      <entry key="M15" value="6.364547407126213" />
+      <entry key="M30" value="10.181874665010842" />
+      <entry key="H1" value="19.90002215457508" />
+      <entry key="H2" value="37.52014418146073" />
+      <entry key="H4" value="73.04851790949269" />
+      <entry key="D1" value="395.91742854714164" />
+      <entry key="W1" value="658.1744922909489" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.28917204597632185" />
-      <entry key="MS500" value="0.7802454812003732" />
-      <entry key="S2" value="0.9466783354769244" />
-      <entry key="S5" value="1.1892901787160841" />
-      <entry key="S10" value="1.9750449549015978" />
-      <entry key="S30" value="4.965896223000808" />
-      <entry key="S60" value="6.939638065586277" />
-      <entry key="M2" value="9.009447600378351" />
-      <entry key="M5" value="16.69313748926252" />
-      <entry key="M10" value="26.485958421938786" />
-      <entry key="M15" value="33.27388142401389" />
-      <entry key="M30" value="53.47746561489015" />
-      <entry key="H1" value="100.24846818931717" />
-      <entry key="H2" value="178.65673241873796" />
-      <entry key="H4" value="332.8340312040642" />
-      <entry key="D1" value="1910.1529938018919" />
-      <entry key="W1" value="3236.3663977335955" />
+      <entry key="MS100" value="0.004100455795402608" />
+      <entry key="MS500" value="0.3330952469544202" />
+      <entry key="S2" value="0.7949303538085906" />
+      <entry key="S5" value="1.158177722554917" />
+      <entry key="S10" value="1.4587475292941872" />
+      <entry key="S30" value="1.9620969225246545" />
+      <entry key="S60" value="3.2072299660458077" />
+      <entry key="M2" value="5.873306992337722" />
+      <entry key="M5" value="13.957554999870448" />
+      <entry key="M10" value="24.426879448864923" />
+      <entry key="M15" value="31.783584244280636" />
+      <entry key="M30" value="52.59778989024317" />
+      <entry key="H1" value="99.51387039750438" />
+      <entry key="H2" value="178.20397789669582" />
+      <entry key="H4" value="332.5418583509159" />
+      <entry key="D1" value="1909.9545911359594" />
+      <entry key="W1" value="3237.834036714363" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -183,7 +180,7 @@
       <workItem from="1796940554644" duration="3340000" />
       <workItem from="1796996549455" duration="18913000" />
       <workItem from="1797077135741" duration="11682000" />
-      <workItem from="1797106131083" duration="5013000" />
+      <workItem from="1797106131083" duration="5782000" />
     </task>
     <servers />
   </component>
@@ -215,19 +212,6 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs</url>
-          <line>392</line>
-          <properties documentPath="C:\Users\gauth\source\git\Perso\gambler-cat\Assets\Scripts\PlayerMovement\PlayerController.cs" containingFunctionPresentation="Method 'UpdateAudio'">
-            <startOffsets>
-              <option value="12789" />
-            </startOffsets>
-            <endOffsets>
-              <option value="12843" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="4" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
