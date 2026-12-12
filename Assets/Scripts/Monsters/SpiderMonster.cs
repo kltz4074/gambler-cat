@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -19,6 +20,7 @@ public class SpiderMonster : MonoBehaviour
 
     [SerializeField]
     private Transform playerTransform;
+    private HealthManager playerHealthManager;
 
     public bool canDetect;
     private float detectCounter;
@@ -29,10 +31,16 @@ public class SpiderMonster : MonoBehaviour
     public float walkSpeed;
     public float runSpeed;
 
+    private float attackCounter;
+    public float attackCooldown;
+
     public float angularSpeed;
     public bool hasWaitTime;
     public float waitTime;
 
+    public float damage;
+
+    private bool isAttacking;
     public bool hasFollowLimit;
     public float followLimit;
     private float followCounter;
@@ -43,8 +51,12 @@ public class SpiderMonster : MonoBehaviour
     void Start()
     {
         monsterScript = GetComponent<Monster>();
+        playerTransform = GameObject.FindWithTag("Player").transform;
+        playerHealthManager = playerTransform.GetComponent<HealthManager>();
 
         //Default values
+        isAttacking = false;
+        attackCounter = attackCooldown;
         followCounter = 0.0f;
         currentMovePoint = 0;
         detectCounter = 0.0f;
@@ -95,7 +107,8 @@ public class SpiderMonster : MonoBehaviour
                     agent.isStopped = false;
                     agent.SetDestination(playerTransform.position);
 
-                    if(moveSpeed!=runSpeed)
+
+                    if (moveSpeed != runSpeed)
                     {
                         //Update speed in this script
                         moveSpeed = runSpeed;
@@ -106,7 +119,7 @@ public class SpiderMonster : MonoBehaviour
                     }
 
                     //If monster has a follow time limit
-                    if (hasFollowLimit)
+                    if (hasFollowLimit && !isAttacking)
                     {
                         //Count time
                         followCounter += Time.deltaTime;
@@ -114,6 +127,7 @@ public class SpiderMonster : MonoBehaviour
                         //If it's time to stop following
                         if(followCounter > followLimit)
                         {
+                            Debug.Log("Spider Monster Goes Back To Patrol");
                             //Reset the counter
                             followCounter = 0.0f;
 
@@ -134,7 +148,7 @@ public class SpiderMonster : MonoBehaviour
                 //If player is not visible and monster is not moving
                 else if (agent.velocity.magnitude < 0.1f)
                 {
-
+                    Debug.Log("Spider Monster Doesn'T See Player");
                     //If idle coroutine is NOT running, start it
                     if (idleCoroutine == null)
                         idleCoroutine = StartCoroutine(Idle());
@@ -145,21 +159,65 @@ public class SpiderMonster : MonoBehaviour
 
     }
 
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log("Spider Monster Enters Player");
+            canDetect = false;
+            isAttacking = true;
+            agent.isStopped = true;
+            moveSpeed = 0;
+            agent.speed = moveSpeed;
+            animator.SetFloat("moveSpeed", 0.0f);
+        }
+    }
+
+    private void OnTriggerStay(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log("Spider Monster Stays In Player");
+            attackCounter += Time.deltaTime;
+            if(attackCounter > attackCooldown)
+            {
+                Debug.Log("Spider Attacks Player");
+                attackCounter = 0.0f;
+                animator.SetTrigger("AttackTrigger");
+            }
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log("Spider Monster Exits Player");
+            canDetect = true;
+            isAttacking = false;
+            agent.isStopped = false;
+        }
+    }
+
     IEnumerator Idle()
     {
+        if (isAttacking)
+            isAttacking = false;
+
         Debug.Log("Spider Idle Coroutine Started");
 
         float waitCounter = 0.0f;
 
-        //Start moving to current point
-        agent.SetDestination(movePoints[currentMovePoint].position);
-
+        agent.isStopped = false;
         //Update move speed in this script
         moveSpeed = walkSpeed;
         //Update agent speed
         agent.speed = moveSpeed;
         //Enable walking animation
         animator.SetFloat("moveSpeed", 0.5f);
+
+        //Start moving to current point
+        agent.SetDestination(movePoints[currentMovePoint].position);
 
         while (true)
         {
@@ -259,5 +317,10 @@ public class SpiderMonster : MonoBehaviour
             return false;
         }
         
+    }
+
+    public void DealDamageToPlayer()
+    {
+        playerHealthManager.TakeDamage(damage);
     }
 }
