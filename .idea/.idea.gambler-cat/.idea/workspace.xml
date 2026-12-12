@@ -10,7 +10,12 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="" />
+    <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main-Office.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main-Office.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,59 +46,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000003389911862" />
-      <entry key="S60" value="1.001784309632254" />
-      <entry key="M2" value="1.162043693576575" />
-      <entry key="M5" value="3.7330411984779537" />
-      <entry key="M10" value="8.983482292161746" />
-      <entry key="M15" value="14.892858090398436" />
-      <entry key="M30" value="37.1626400243778" />
-      <entry key="H1" value="79.51490173905489" />
-      <entry key="H2" value="137.87314378406998" />
-      <entry key="H4" value="255.1242672553885" />
-      <entry key="D1" value="1510.1696022102867" />
-      <entry key="W1" value="2548.437608594794" />
+      <entry key="S2" value="1.0000038072198796" />
+      <entry key="S5" value="1.0208700772155095" />
+      <entry key="S10" value="1.3786417082327407" />
+      <entry key="S30" value="3.6412869038635685" />
+      <entry key="S60" value="5.311156688632509" />
+      <entry key="M2" value="7.043466678886168" />
+      <entry key="M5" value="13.384211435471688" />
+      <entry key="M10" value="21.597944593292603" />
+      <entry key="M15" value="27.30442669403019" />
+      <entry key="M30" value="43.79105332600533" />
+      <entry key="H1" value="80.83425096985862" />
+      <entry key="H2" value="141.64177483958076" />
+      <entry key="H4" value="260.2982144432811" />
+      <entry key="D1" value="1514.7918901923365" />
+      <entry key="W1" value="2579.086544564038" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.860160411236447E-130" />
-      <entry key="S5" value="3.0409156460664892E-52" />
-      <entry key="S10" value="2.3642746009723137E-26" />
-      <entry key="S30" value="4.539899296622833E-9" />
-      <entry key="S60" value="1.025903731651259E-4" />
-      <entry key="M2" value="0.01770308789250567" />
-      <entry key="M5" value="0.4406011471415182" />
-      <entry key="M10" value="1.5289457806830775" />
-      <entry key="M15" value="2.977602034552084" />
-      <entry key="M30" value="9.057123816488216" />
-      <entry key="H1" value="21.012714975188054" />
-      <entry key="H2" value="38.68429374432599" />
-      <entry key="H4" value="74.26668079610742" />
-      <entry key="D1" value="396.37913272215957" />
-      <entry key="W1" value="651.4150600251234" />
+      <entry key="MS100" value="7.366504103535074E-42" />
+      <entry key="MS500" value="6.170858433933446E-9" />
+      <entry key="S2" value="0.012694438445173312" />
+      <entry key="S5" value="0.259373302639668" />
+      <entry key="S10" value="0.7179178262483321" />
+      <entry key="S30" value="1.4203656331573353" />
+      <entry key="S60" value="1.6908485033596181" />
+      <entry key="M2" value="2.0062556090601023" />
+      <entry key="M5" value="3.34156841833832" />
+      <entry key="M10" value="4.914546264869649" />
+      <entry key="M15" value="5.991598304058919" />
+      <entry key="M30" value="9.703673179848897" />
+      <entry key="H1" value="19.4296381998209" />
+      <entry key="H2" value="37.02829232440037" />
+      <entry key="H4" value="72.54803462255842" />
+      <entry key="D1" value="395.37244691929436" />
+      <entry key="W1" value="657.2826085320524" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.705428724350115E-5" />
-      <entry key="MS500" value="0.12994742939690987" />
-      <entry key="S2" value="0.6004017137426043" />
-      <entry key="S5" value="0.8154113819546052" />
-      <entry key="S10" value="0.9030013189107783" />
-      <entry key="S30" value="0.966561773277139" />
-      <entry key="S60" value="0.9850156970566878" />
-      <entry key="M2" value="1.1706867692952014" />
-      <entry key="M5" value="4.165677819111333" />
-      <entry key="M10" value="10.503568961562534" />
-      <entry key="M15" value="17.8603996385814" />
-      <entry key="M30" value="46.206391771408605" />
-      <entry key="H1" value="100.51319249843581" />
-      <entry key="H2" value="176.54480610143983" />
-      <entry key="H4" value="329.3791324736707" />
-      <entry key="D1" value="1906.5374634448447" />
-      <entry key="W1" value="3199.849951281391" />
+      <entry key="MS100" value="0.28917204597632185" />
+      <entry key="MS500" value="0.7802454812003732" />
+      <entry key="S2" value="0.9466783354769244" />
+      <entry key="S5" value="1.1892901787160841" />
+      <entry key="S10" value="1.9750449549015978" />
+      <entry key="S30" value="4.965896223000808" />
+      <entry key="S60" value="6.939638065586277" />
+      <entry key="M2" value="9.009447600378351" />
+      <entry key="M5" value="16.69313748926252" />
+      <entry key="M10" value="26.485958421938786" />
+      <entry key="M15" value="33.27388142401389" />
+      <entry key="M30" value="53.47746561489015" />
+      <entry key="H1" value="100.24846818931717" />
+      <entry key="H2" value="178.65673241873796" />
+      <entry key="H4" value="332.8340312040642" />
+      <entry key="D1" value="1910.1529938018919" />
+      <entry key="W1" value="3236.3663977335955" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -147,11 +152,11 @@
       <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="33820">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" />
+      <option name="pid" value="33820" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -178,7 +183,7 @@
       <workItem from="1796940554644" duration="3340000" />
       <workItem from="1796996549455" duration="18913000" />
       <workItem from="1797077135741" duration="11682000" />
-      <workItem from="1797106131083" duration="3484000" />
+      <workItem from="1797106131083" duration="5013000" />
     </task>
     <servers />
   </component>
@@ -210,6 +215,19 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs</url>
+          <line>392</line>
+          <properties documentPath="C:\Users\gauth\source\git\Perso\gambler-cat\Assets\Scripts\PlayerMovement\PlayerController.cs" containingFunctionPresentation="Method 'UpdateAudio'">
+            <startOffsets>
+              <option value="12789" />
+            </startOffsets>
+            <endOffsets>
+              <option value="12843" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

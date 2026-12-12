@@ -459,6 +459,7 @@ MonoBehaviour:
   volume: {fileID: 5111511963876204756}
   crouchingVignetteIntensity: 0.4
   vignetteSmoothSpeed: 5
+  audioSourceFootsteps: {fileID: 7280335323698235723}
 --- !u!114 &8357304220221093915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2089,11 +2090,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: fc7ac2a15dd34344cb54a281552a5b7e, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
