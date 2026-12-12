@@ -80,6 +80,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Volume volume;
     [SerializeField] private float crouchingVignetteIntensity = 0.4f;
     [SerializeField] private float vignetteSmoothSpeed = 5f;
+    
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSourceFootsteps;
     #endregion
 
     #region Private variables
@@ -204,6 +207,7 @@ public class PlayerController : MonoBehaviour
         UpdateVignette();
         UpdateMovementState();
         UpdateAnimator();
+        UpdateAudio();
         CameraLook();
         UpdateCameraTilt();
         UpdateFOV();
@@ -382,6 +386,27 @@ public class PlayerController : MonoBehaviour
         currentMoveInput = Vector2.zero;
         currentLookInput = Vector2.zero;
         rb.linearVelocity = Vector3.zero;
+    }
+
+    private void UpdateAudio()
+    {
+        bool isMoving = currentMoveInput.sqrMagnitude > 0.01f;
+        if (canWalk && isMoving)
+        {
+            if (audioSourceFootsteps.isPlaying)
+                return;
+            
+            audioSourceFootsteps.Play();
+            Debug.Log("FootSteps Started");
+        }
+        else
+        {
+            if (!audioSourceFootsteps.isPlaying) 
+                return;
+            
+            audioSourceFootsteps.Stop();
+            Debug.Log("FootSteps Stopped");
+        }
     }
 
     #endregion

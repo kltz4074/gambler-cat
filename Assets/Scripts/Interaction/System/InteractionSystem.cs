@@ -35,14 +35,15 @@ public class InteractionSystem : MonoBehaviour
         playerCollider = GetComponent<Collider>();
 
         interactAction = interactActionReference.action;
-        dropAction = dropActionReference.action;
+        dropAction = dropActionReference?.action;
         triggerItemAction = triggerItemReference.action;
     }
 
     private void OnEnable()
     {
         interactAction.Enable();
-        dropAction.Enable();
+        //dropAction.Enable();
+        dropAction.Disable();
         triggerItemAction.Enable();
     }
 
