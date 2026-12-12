@@ -17,8 +17,6 @@ public class CrankLever : MonoBehaviour
     [SerializeField] private InputActionAsset inputActionAsset = null;
     [SerializeField] private InputActionReference inputActionMouseClick = null;
     [SerializeField] private InputActionReference inputActionMousePosition = null;
-    private InputAction inputActionMouseClickBackup = null;
-    private InputAction inputActionMousePositionBackup = null;
     
     /// <summary>
     /// If the mouse is too close to the pivot, the rotation becomes unstable
@@ -27,7 +25,11 @@ public class CrankLever : MonoBehaviour
 
     [SerializeField] private Vector3 localAxis = Vector3.up;
     
-    [SerializeField] private float maxCursorOffset = 360f;
+    [SerializeField] private AudioSource audioSource = null;
+    [SerializeField] private AudioClip crankLeverSound = null;
+    
+    private InputAction inputActionMouseClickBackup = null;
+    private InputAction inputActionMousePositionBackup = null;
     
     private Camera cam = null;
     private bool isDragging = false;
@@ -97,9 +99,6 @@ public class CrankLever : MonoBehaviour
         if (!Physics.Raycast(ray, out RaycastHit hit, 10000f, handleMask))
             return;
 
-        // if (!TryGetPlanePoint(camPos, out Vector3 planePoint))
-        //     return;
-
         isDragging = true;
         prevCursorPos = camPos;
     }
@@ -123,6 +122,7 @@ public class CrankLever : MonoBehaviour
             !TryGetPlanePoint(newCursorPos, out Vector3 newPoint))
         {
             prevCursorPos = newCursorPos;
+            StopAudio();
             return;
         }
 
@@ -133,6 +133,7 @@ public class CrankLever : MonoBehaviour
             b.sqrMagnitude < minPivotDistance * minPivotDistance)
         {
             prevCursorPos = newCursorPos;
+            StopAudio();
             return;
         }
 
@@ -145,6 +146,8 @@ public class CrankLever : MonoBehaviour
         float step = Mathf.Min(cursorDelta, maxRotationRate * Time.deltaTime);
         pivot.Rotate(localAxis, step, Space.Self);
         OnNewAngleAdded?.Invoke(step);
+
+        PlayAudio(crankLeverSound, true);
     }
 
     private bool TryGetPlanePoint(Vector2 cursorPos, out Vector3 point)
@@ -170,5 +173,23 @@ public class CrankLever : MonoBehaviour
         return new Vector2(
             mousePos.x / Screen.width  * rt.width,
             mousePos.y / Screen.height * rt.height);
+    }
+
+    private void PlayAudio(AudioClip clip, bool loop = false)
+    {
+        if (audioSource.clip == clip && audioSource.isPlaying)
+            return;
+        
+        audioSource.loop = loop;
+        audioSource.clip = clip;
+        audioSource.Play();
+    }
+
+    private void StopAudio()
+    {
+        if (!audioSource.isPlaying)
+            return;
+        
+        audioSource.Stop();
     }
 }

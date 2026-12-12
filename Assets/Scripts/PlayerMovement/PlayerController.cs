@@ -227,6 +227,9 @@ public class PlayerController : MonoBehaviour
     #region Movement
     private void UpdateMovementState()
     {
+        if (!canWalk)
+            return;
+        
         bool moving = currentMoveInput.sqrMagnitude > 0.01f;
         bool sprintPressed = sprintAction != null && sprintAction.action.IsPressed();
 
@@ -243,7 +246,7 @@ public class PlayerController : MonoBehaviour
 
     private void HandleMovement()
     {
-        if (playerCamera == null) return;
+        if (playerCamera == null || !canWalk) return;
 
         Transform camTransform = playerCamera.transform;
         Vector3 forward = Vector3.ProjectOnPlane(camTransform.forward, Vector3.up).normalized;
@@ -254,7 +257,7 @@ public class PlayerController : MonoBehaviour
         Vector3 moveDirection = (forward * currentMoveInput.y + right * currentMoveInput.x).normalized;
 
         float control = isGrounded ? 1f : airControlMultiplier;
-        Vector3 targetVelocity = moveDirection * currentSpeed * control;
+        Vector3 targetVelocity = moveDirection * (currentSpeed * control);
 
         Vector3 velocity = rb.linearVelocity;
         Vector3 horizontalVelocity = new Vector3(velocity.x, 0f, velocity.z);
@@ -359,7 +362,7 @@ public class PlayerController : MonoBehaviour
         }
 
         currentAnimSpeed = Mathf.Lerp(currentAnimSpeed, targetSpeed, Time.deltaTime * 15f);
-        if (!moving && currentAnimSpeed < 0.01f) currentAnimSpeed = 0f;
+        if (!moving && currentAnimSpeed < 0.01f || !canWalk) currentAnimSpeed = 0f;
 
         animator.SetFloat(SpeedHash, currentAnimSpeed);
         animator.SetBool(GroundedHash, isGrounded);
@@ -368,12 +371,17 @@ public class PlayerController : MonoBehaviour
 
     public void ResetMovement()
     {
-        currentMoveInput = Vector2.zero;
-        currentLookInput = Vector2.zero;
-        rb.linearVelocity = Vector3.zero;
+        StopMovement();
         isSprinting = false;
         isCrouching = false;
         currentSpeed = moveSpeed;
+    }
+
+    public void StopMovement()
+    {
+        currentMoveInput = Vector2.zero;
+        currentLookInput = Vector2.zero;
+        rb.linearVelocity = Vector3.zero;
     }
 
     #endregion

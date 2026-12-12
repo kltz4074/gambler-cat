@@ -12,9 +12,14 @@ public class InspectingGunCode : InspectingGunBase
         crankLever.enabled = true;
         crankLever.OnNewAngleAdded += CrankLever_OnOnNewAngleAdded;
 
+        player.canWalk = false;
+        player.canSprint = false;
+        player.canJump = false;
         player.canLook = false;
         Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
+        
+        player.StopMovement();
     }
 
     public override void EndInspecting()
@@ -24,6 +29,9 @@ public class InspectingGunCode : InspectingGunBase
         crankLever.OnNewAngleAdded -= CrankLever_OnOnNewAngleAdded;
         crankLever.enabled = false;
         
+        player.canWalk = true;
+        player.canSprint = true;
+        player.canJump = true;
         player.canLook = true;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
@@ -31,6 +39,6 @@ public class InspectingGunCode : InspectingGunBase
     
     private void CrankLever_OnOnNewAngleAdded(float angle)
     {
-        gunData.AddCharge(Mathf.Abs(angle) / 360f);
+        gunData.AddCharge((Mathf.Abs(angle) / 360f) * gunData.chargeRate);
     }
 }

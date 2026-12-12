@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -23,6 +24,9 @@ public class GunBullet : MonoBehaviour
     //Behaviour
     private bool isPiercing = false;
     private bool canDestroyWalls = false;
+    private EPropsInteractionType propsType = EPropsInteractionType.None;
+    private ForceMode forceMode = ForceMode.Impulse;
+    private float forceApplied = 0;
     
     private bool isFading = false;
 
@@ -43,13 +47,18 @@ public class GunBullet : MonoBehaviour
         gameObject.transform.localScale = Vector3.one * baseRadius;
     }
 
-    public void InitializeBullet(ChargedBulletData bulletData, float bulletSpeed)
+    public void InitializeBullet(ChargedBulletData bulletData)
     {
         damage = bulletData.damage;
-        speed = bulletSpeed;
+        speed = bulletData.speed;
         collider.radius *= bulletData.projectileRadiusMultiplier;
+        
         isPiercing = bulletData.isPiercing;
         canDestroyWalls = bulletData.canDestroyWalls;
+        propsType = bulletData.propsInteractionType;
+        forceMode = bulletData.ForceMode;
+        forceApplied = bulletData.forceApplied;
+        
         isFading = false;
         
         rb.linearVelocity = transform.forward * speed;
@@ -76,7 +85,7 @@ public class GunBullet : MonoBehaviour
         if ((enemyMask.value & otherLayer) != 0 && !hitEnemies.Contains(other.gameObject))
         {
             hitEnemies.Add(other.gameObject);
-            other.GetComponent<IDamageable>()?.TakeDamage(damage);
+            other.GetComponent<HealthManager>()?.TakeDamage(damage);
             if (!isPiercing) 
                 StopBullet();
             
@@ -86,10 +95,18 @@ public class GunBullet : MonoBehaviour
         // Prop
         if ((propsMask.value & otherLayer) != 0)
         {
-            if (isPiercing)
+            switch (propsType)
             {
-                Destroy(other.gameObject);
-                return;
+                case EPropsInteractionType.None:
+                    break;
+                case EPropsInteractionType.Knock:
+                    ApplyForceToBullet(other);
+                    break;
+                case EPropsInteractionType.Destroy:
+                    Destroy(other.gameObject);
+                    break;
+                default:
+                    throw new ArgumentOutOfRangeException();
             }
 
             StopBullet();
@@ -119,5 +136,15 @@ public class GunBullet : MonoBehaviour
             yield return null;
         }
         Destroy(gameObject);
+    }
+
+    private void ApplyForceToBullet(Collider otherCollider)
+    {
+        Rigidbody otherRb = otherCollider.GetComponent<Rigidbody>();
+        
+        Vector3 forceDir = rb.linearVelocity.normalized;
+        Vector3 hitPoint = otherCollider.ClosestPoint(rb.position);
+        
+        otherRb.AddForceAtPosition(forceDir * forceApplied, hitPoint, forceMode);
     }
 }

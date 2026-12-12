@@ -358,6 +358,7 @@ GameObject:
   - component: {fileID: 6057000460186387255}
   - component: {fileID: 2438399805602285959}
   - component: {fileID: 1958044583106557765}
+  - component: {fileID: 4680183637768268373}
   m_Layer: 10
   m_Name: Gun
   m_TagString: Interactable
@@ -497,9 +498,10 @@ MonoBehaviour:
   Grabbed: 0
   gunData: {fileID: 11400000, guid: 50e94701c47a43b43b8f16793dd6f3a8, type: 2}
   inspectingGunBase: {fileID: 1958044583106557765}
-  recoil: {fileID: 0}
   muzzle: {fileID: 3614651059055203171}
   animator: {fileID: 8601771424177429039}
+  rotationBar: {fileID: 8910057752044339134}
+  chargeBar: {fileID: 1138963515467265625}
   canShoot: 1
 --- !u!114 &1958044583106557765
 MonoBehaviour:
@@ -519,6 +521,103 @@ MonoBehaviour:
   chargeGunInput: {fileID: -8725319185871572819, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   crankLever: {fileID: 3184657979115861063}
   player: {fileID: 0}
+--- !u!82 &4680183637768268373
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3294942228628321265}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &5466385805963412179
 GameObject:
   m_ObjectHideFlags: 0
@@ -759,6 +858,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 3184657979115861063}
   m_SourcePrefab: {fileID: 100100000, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+--- !u!137 &1138963515467265625 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -6279312094176233085, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+  m_PrefabInstance: {fileID: 2816174335000170458}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2350798597022066737 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
@@ -813,9 +917,15 @@ MonoBehaviour:
   inputActionMousePosition: {fileID: 8495357326307948908, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   minPivotDistance: 0.025
   localAxis: {x: 0, y: 1, z: 0}
-  maxCursorOffset: 360
+  audioSource: {fileID: 4680183637768268373}
+  crankLeverSound: {fileID: 8300000, guid: fc7ac2a15dd34344cb54a281552a5b7e, type: 3}
 --- !u!4 &3690662563181676092 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1450952579902540262, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+  m_PrefabInstance: {fileID: 2816174335000170458}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &8910057752044339134 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6679944297729536100, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
   m_PrefabInstance: {fileID: 2816174335000170458}
   m_PrefabAsset: {fileID: 0}

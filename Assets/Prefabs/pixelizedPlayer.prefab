@@ -235,6 +235,7 @@ GameObject:
   - component: {fileID: 6548765672936178124}
   - component: {fileID: 8357304220221093915}
   - component: {fileID: 1986033432093200446}
+  - component: {fileID: 6970447434359934828}
   - component: {fileID: 7275677844806954135}
   - component: {fileID: 6258846033718839306}
   - component: {fileID: 5291609373900696056}
@@ -338,6 +339,14 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9155af74-bfd8-44dc-ac98-569d263dff00
     m_ActionName: 'BackOS/MouseClick[/Mouse/leftButton]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: c5a768e2-fd53-4ed4-84d7-815c64a83faf
+    m_ActionName: 'Gameplay/Inspect[/Keyboard/f]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 2ba0a077-dd9f-409e-9f10-e0059ade0719
+    m_ActionName: 'Gameplay/MouseClickPos[/Mouse/position]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Gameplay
@@ -484,6 +493,19 @@ MonoBehaviour:
   interactActionReference: {fileID: 6435215734560450158, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   dropActionReference: {fileID: 3760013428341704882, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   triggerItemReference: {fileID: 9177937923499589867, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
+--- !u!114 &6970447434359934828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1572644712248623499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d6a5d04c5eaecc4f8730cb1e21565be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  MaxHealth: 20
 --- !u!114 &7275677844806954135
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1022,7 +1044,7 @@ Camera:
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 119
+    m_Bits: 55
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 8400000, guid: ed56682055298bc4e86505a3424ee657, type: 2}
   m_TargetDisplay: 0

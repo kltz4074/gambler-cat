@@ -157,7 +157,7 @@ MonoBehaviour:
   baseRadius: 0.1
   enemyMask:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 8192
   propsMask:
     serializedVersion: 2
     m_Bits: 128

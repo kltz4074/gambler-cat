@@ -12,8 +12,16 @@
   <component name="ChangeListManager">
     <list default="true" id="fb58db9f-a7ad-43fd-bfdd-8d433969ca77" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.gambler-cat/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/CrankLever.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Gun.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Monsters/Spider Monster Path.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Monsters/Spider Monster Path.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Player/Gun/Bullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Player/Gun/Bullet.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/pixelizedPlayer.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/test-gun-mechanics_fenrrakk.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/InspectingGunCode.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Monster.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Monster.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerMovement/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Settings/PC_Renderer.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/PC_Renderer.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,71 +39,73 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b6535aa091d41cf8b3ca222ed9ceef0212600/31/7d80e13f/Behaviour.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b6535aa091d41cf8b3ca222ed9ceef0212600/73/d8463f2e/MonoBehaviour.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/2d493256d91544e79548935e5a49a1252b400/e3/c0f56956/Physics.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Data/Player/Gun/GunItemData.asset" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scenes/Menu.unity" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scenes/test-mechanics.unity" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/GunItemData.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Interaction/Items/Gun/Recoil.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/DeathScreen.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Actions/InputActionState.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83/InputSystem/Utilities/DelegateHelpers.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.render-pipelines.core@84bf82d10e47/Runtime/Volume/Volume.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/gauth/source/git/Perso/gambler-cat/Assets/Scripts/Interaction/Items/Gun/InspectingGunBase.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://ChargingGunBase.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000000000067395" />
-      <entry key="S5" value="1.0001249207864995" />
-      <entry key="S10" value="1.0157068059951402" />
-      <entry key="S30" value="1.396980492275458" />
-      <entry key="S60" value="1.8927125465833379" />
-      <entry key="M2" value="2.38464348177791" />
-      <entry key="M5" value="3.750383497404851" />
-      <entry key="M10" value="8.161087131969342" />
-      <entry key="M15" value="15.452079750892514" />
-      <entry key="M30" value="52.39964458176021" />
-      <entry key="H1" value="133.98079316974173" />
-      <entry key="H2" value="266.9737171073455" />
-      <entry key="H4" value="515.0481598778008" />
-      <entry key="D1" value="1564.2588413618387" />
-      <entry key="W1" value="2037.725873064132" />
+      <entry key="MS100" value="3.462367394212309E-62" />
+      <entry key="MS500" value="8.883658621790414E-13" />
+      <entry key="S2" value="0.0016327340670280013" />
+      <entry key="S5" value="0.1163546592201135" />
+      <entry key="S10" value="0.48239946816356666" />
+      <entry key="S30" value="1.2449643380371702" />
+      <entry key="S60" value="1.5827124440835305" />
+      <entry key="M2" value="1.9641690339011668" />
+      <entry key="M5" value="3.7827431619262377" />
+      <entry key="M10" value="6.5309201547886335" />
+      <entry key="M15" value="8.84073231532331" />
+      <entry key="M30" value="14.204865369956293" />
+      <entry key="H1" value="25.973398185097043" />
+      <entry key="H2" value="75.06407810400472" />
+      <entry key="H4" value="246.13742860067813" />
+      <entry key="D1" value="1541.9425607042865" />
+      <entry key="W1" value="2379.553170583079" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.396E-320" />
-      <entry key="S2" value="1.24422516516192E-80" />
-      <entry key="S5" value="1.0913387913975678E-32" />
-      <entry key="S10" value="1.0446716210340159E-16" />
-      <entry key="S30" value="4.715808776758254E-6" />
-      <entry key="S60" value="0.0022605593853926927" />
-      <entry key="M2" value="0.05985030396032322" />
-      <entry key="M5" value="0.6762215573216723" />
-      <entry key="M10" value="2.1437209596707225" />
-      <entry key="M15" value="3.8433460150293652" />
-      <entry key="M30" value="10.696771881385713" />
-      <entry key="H1" value="26.08508253924911" />
-      <entry key="H2" value="54.70701492487804" />
-      <entry key="H4" value="113.24758889598723" />
-      <entry key="D1" value="364.6839769181183" />
-      <entry key="W1" value="477.1936333079446" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000007" />
+      <entry key="S2" value="1.0001646283022514" />
+      <entry key="S5" value="1.030662093229388" />
+      <entry key="S10" value="1.1751059485836728" />
+      <entry key="S30" value="1.5594591538977105" />
+      <entry key="S60" value="1.7502884265914376" />
+      <entry key="M2" value="1.9672660827052568" />
+      <entry key="M5" value="3.119963399377767" />
+      <entry key="M10" value="5.315452073047311" />
+      <entry key="M15" value="7.378369267113225" />
+      <entry key="M30" value="11.960467685294256" />
+      <entry key="H1" value="18.630349764480847" />
+      <entry key="H2" value="35.67884888442417" />
+      <entry key="H4" value="82.8105301380242" />
+      <entry key="D1" value="402.92647694524555" />
+      <entry key="W1" value="604.9869030318592" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8888426811665702" />
-      <entry key="MS500" value="0.9767085289622274" />
-      <entry key="S2" value="0.9941255713415413" />
-      <entry key="S5" value="0.9977548508507977" />
-      <entry key="S10" value="1.013483736991116" />
-      <entry key="S30" value="1.3876099351843574" />
-      <entry key="S60" value="1.8846057170389567" />
-      <entry key="M2" value="2.4361571283943966" />
-      <entry key="M5" value="4.41896350387008" />
-      <entry key="M10" value="10.295962287297952" />
-      <entry key="M15" value="19.285392298866135" />
-      <entry key="M30" value="63.08241602168533" />
-      <entry key="H1" value="160.04883503938456" />
-      <entry key="H2" value="321.6631444727628" />
-      <entry key="H4" value="628.2771226542977" />
-      <entry key="D1" value="1928.931978628276" />
-      <entry key="W1" value="2514.9174415806087" />
+      <entry key="MS100" value="2.9438667668231456E-4" />
+      <entry key="MS500" value="0.19669061133907945" />
+      <entry key="S2" value="0.6675868191624417" />
+      <entry key="S5" value="0.9891019224092679" />
+      <entry key="S10" value="1.5590931911863188" />
+      <entry key="S30" value="2.7570711700975896" />
+      <entry key="S60" value="3.305830613807333" />
+      <entry key="M2" value="3.9152708664497333" />
+      <entry key="M5" value="6.889529761881537" />
+      <entry key="M10" value="11.833212451862563" />
+      <entry key="M15" value="16.20602383303858" />
+      <entry key="M30" value="26.153752103235075" />
+      <entry key="H1" value="44.59423192672144" />
+      <entry key="H2" value="110.73311642580086" />
+      <entry key="H4" value="328.93543458019576" />
+      <entry key="D1" value="1944.8574849252857" />
+      <entry key="W1" value="2984.5375305524485" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -107,26 +117,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;production/gun&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Attach to Unity Editor.Attach to Unity Editor.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "XThreadsFramesViewSplitterKey": "0.44179106",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "production/gun",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Unity.exe" />
@@ -148,11 +159,11 @@
       <option name="MIXED_MODE_DEBUG" value="0" />
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="22536">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" />
+      <option name="pid" value="22536" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -176,6 +187,8 @@
       <workItem from="1796663670473" duration="707000" />
       <workItem from="1796818048034" duration="26279000" />
       <workItem from="1796909512073" duration="4644000" />
+      <workItem from="1796940554644" duration="3340000" />
+      <workItem from="1796996549455" duration="18913000" />
     </task>
     <servers />
   </component>
