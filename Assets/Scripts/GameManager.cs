@@ -76,7 +76,7 @@ public class GameManager : MonoBehaviour
             return;
 
         sceneLoading = true;
-        Time.timeScale = 0f;
+        Time.timeScale = 0.01f;
         settingsPanel.SetActive(false);
         deathScreen.SetActive(false);
         loadingScreen.sceneID = sceneIndex;
@@ -97,7 +97,7 @@ public class GameManager : MonoBehaviour
 
     private void ShowMenu(GameObject panel)
     {
-        Time.timeScale = 0f;
+        Time.timeScale = 0.01f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         panel.transform.SetAsLastSibling();

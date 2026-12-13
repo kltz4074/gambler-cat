@@ -106,17 +106,13 @@ public class SpiderMonster : MonoBehaviour
                 //If player is visible
                 if (PlayerIsVisible())
                 {
-                    Debug.Log("Spider sees the player!");
-
                     //If idle coroutine is running, stop it
                     if (idleCoroutine != null)
                     {
-                        Debug.Log("Spider Idle Coroutine Stoped");
                         StopCoroutine(idleCoroutine);
                         idleCoroutine = null;
                     }
 
-                    Debug.Log("Moving towards the player!");
                     //Move to player
                     agent.isStopped = false;
                     agent.SetDestination(playerTransform.position);
@@ -141,7 +137,6 @@ public class SpiderMonster : MonoBehaviour
                         //If it's time to stop following
                         if(followCounter > followLimit)
                         {
-                            Debug.Log("Spider Monster Goes Back To Patrol");
                             //Reset the counter
                             followCounter = 0.0f;
 
@@ -162,7 +157,6 @@ public class SpiderMonster : MonoBehaviour
                 //If player is not visible and monster is not moving
                 else if (agent.velocity.magnitude < 0.1f)
                 {
-                    Debug.Log("Spider Monster Doesn'T See Player");
                     //If idle coroutine is NOT running, start it
                     if (idleCoroutine == null)
                         idleCoroutine = StartCoroutine(Idle());
@@ -183,8 +177,6 @@ public class SpiderMonster : MonoBehaviour
         //If collider is player
         if (other.CompareTag("Player"))
         {
-            Debug.Log("Spider Monster Enters Player");
-
             //Stop idle coroutine if it is running
             if (idleCoroutine != null)
                 StopCoroutine(idleCoroutine);
@@ -222,7 +214,6 @@ public class SpiderMonster : MonoBehaviour
             if (!isColliding)
                 isColliding = true;
 
-            Debug.Log("Spider Monster Stays In Player");
 
             //Attack logic
             attackCounter += Time.deltaTime;
@@ -232,7 +223,6 @@ public class SpiderMonster : MonoBehaviour
                 Vector3 lookAtPosition = new Vector3(other.transform.position.x, transform.position.y, other.transform.position.z);
                 transform.LookAt(lookAtPosition);
 
-                Debug.Log("Spider Attacks Player");
 
                 //Reset counter
                 attackCounter = 0.0f;
@@ -252,7 +242,6 @@ public class SpiderMonster : MonoBehaviour
         //If collider is player
         if (other.CompareTag("Player"))
         {
-            Debug.Log("Spider Monster Exits Player");
 
             //Start detecting
             canDetect = true;
@@ -273,7 +262,6 @@ public class SpiderMonster : MonoBehaviour
         if (isAttacking)
             isAttacking = false;
 
-        Debug.Log("Spider Idle Coroutine Started");
 
         float waitCounter = 0.0f;
 
@@ -293,7 +281,6 @@ public class SpiderMonster : MonoBehaviour
             //If we reached a point
             if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance)
             {
-                Debug.Log("Spider Switches Points");
 
                 canDetect = true;
 
@@ -309,7 +296,6 @@ public class SpiderMonster : MonoBehaviour
                     pointAddAmount = 1;
                 }
 
-                Debug.Log("Spider moves to point " + currentMovePoint.ToString());
                 //Start moving to current point
                 agent.SetDestination(movePoints[currentMovePoint].position);
 
