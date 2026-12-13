@@ -36,7 +36,7 @@ public class GameManager : MonoBehaviour
 
     private void OnDisable()
     {
-        //playerController.GetComponent<HealthManager>().OnDeath += OnDeath;
+        //playerController.GetComponent<HealthManager>().OnDeath -= OnDeath;
     }
 
     private void Update()
@@ -102,12 +102,14 @@ public class GameManager : MonoBehaviour
 
     private void OnDeath()
     {
+        GlobalCameraShake.StopShake();
+        
         playerController.canLook = false;
+        gunItem.canShoot = false;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        Time.timeScale = 0.0f;
-        deathScreen.SetActive(true);
         AudioListener.pause = false;
-        gunItem.canShoot = false;
+        deathScreen.SetActive(true);
+        Time.timeScale = 0.0f;
     }
 }
