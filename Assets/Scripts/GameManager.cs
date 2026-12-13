@@ -105,11 +105,11 @@ public class GameManager : MonoBehaviour
         GlobalCameraShake.StopShake();
         
         playerController.canLook = false;
+        gunItem.canShoot = false;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        Time.timeScale = 0.0f;
-        deathScreen.SetActive(true);
         AudioListener.pause = false;
-        gunItem.canShoot = false;
+        deathScreen.SetActive(true);
+        Time.timeScale = 0.0f;
     }
 }

@@ -9,12 +9,10 @@ public class DeathScreen : MonoBehaviour
     public void Retry()
     {
         gameManager.ReloadScene();
-        gameObject.SetActive(false);
     }
     
     public void ExitToMainMenu()
     {
         gameManager.ExitToMenu();
-        gameObject.SetActive(false);
     }
 }
