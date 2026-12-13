@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 060c128cf2465444989a10cc23136c94, type: 3}
   m_Name: ChargedBulletData_Charge1
   m_EditorClassIdentifier: Assembly-CSharp::ChargedBulletData
-  <startingCharge>k__BackingField: 1
+  <startingCharge>k__BackingField: 2
   <damage>k__BackingField: 50
   <speed>k__BackingField: 50
   <projectileRadiusMultiplier>k__BackingField: 1
   <impactRadiusMultiplier>k__BackingField: 1.5
   <isPiercing>k__BackingField: 0
   <canDestroyWalls>k__BackingField: 0
+  <propsInteractionType>k__BackingField: 0
+  <ForceMode>k__BackingField: 1
+  <forceApplied>k__BackingField: 10

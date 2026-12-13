@@ -22,6 +22,8 @@ public class Monster : MonoBehaviour
     private void HealthManager_OnDeath()
     {
         spiderMonster.agent.isStopped = true;
+        spiderMonster.agent.nextPosition = transform.position;
+        spiderMonster.animator.SetTrigger("DeathTrigger");
         audioSource.Stop();
         AudioSource.PlayClipAtPoint(audioClipDeath, transform.position, 1f);
         Destroy(gameObject, audioClipDeath.length);

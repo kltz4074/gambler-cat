@@ -33,7 +33,7 @@ public class HealthManager : MonoBehaviour
 
     private void TryTriggerDeath()
     {
-        if (currentHealth > 0f)
+        if (currentHealth >= 0f)
             return;
         
         isDead = true;

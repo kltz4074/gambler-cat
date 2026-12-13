@@ -18,5 +18,7 @@ MonoBehaviour:
   <projectileRadiusMultiplier>k__BackingField: 2
   <impactRadiusMultiplier>k__BackingField: 5
   <isPiercing>k__BackingField: 1
+  <canDestroyWalls>k__BackingField: 0
   <propsInteractionType>k__BackingField: 2
-  <canDestroyWalls>k__BackingField: 1
+  <ForceMode>k__BackingField: 1
+  <forceApplied>k__BackingField: 10
