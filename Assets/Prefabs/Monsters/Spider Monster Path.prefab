@@ -661,7 +661,7 @@ SkinnedMeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -3846018093981099296, guid: 6c0b3573d56f723459aaaea65e4df582, type: 3}
+  - {fileID: 2100000, guid: e30684ec9620599438296d56dc7da886, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1431,7 +1431,7 @@ SkinnedMeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6478536213147159724, guid: 6c0b3573d56f723459aaaea65e4df582, type: 3}
+  - {fileID: 2100000, guid: 0a6f5659924deb242acdeafc5c8d75fb, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2245,7 +2245,7 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5
+  m_Radius: 1
   m_Height: 2.6316538
   m_Direction: 1
   m_Center: {x: 0, y: 1.263272, z: 0}
@@ -2332,6 +2332,7 @@ MonoBehaviour:
   followLimit: 4
   audioSource: {fileID: 2560838907296402333}
   audioClipFootStep: {fileID: 8300000, guid: 8be4741b33f189545bda4607b7e03a7d, type: 3}
+  isDead: 0
 --- !u!114 &8779307539115916983
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2344,6 +2345,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73a1d9b18108e45448e6367f46fc2ffc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Monster
+  spiderMonster: {fileID: 2253992578833951234}
   healthManager: {fileID: 818832828433706189}
   audioSource: {fileID: 2560838907296402333}
   audioClipDeath: {fileID: 8300000, guid: 0f18ed6078a9c704aba3aac166fa439b, type: 3}
@@ -2397,11 +2399,11 @@ AudioSource:
   m_GameObject: {fileID: 6588272564049135405}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 658cf4c22680a194c9140a6b6ca1fb57, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -2930,7 +2932,7 @@ SkinnedMeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4874126678125670354, guid: 6c0b3573d56f723459aaaea65e4df582, type: 3}
+  - {fileID: 2100000, guid: a4f731ead6ede53419727bb7566bc88a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
