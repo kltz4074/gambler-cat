@@ -1,13 +1,19 @@
+using System.Collections;
 using UnityEngine;
 
 public class Monster : MonoBehaviour
 {
-    [SerializeField] private HealthManager healthManager;
+    [SerializeField] private SpiderMonster spiderMonster = null;
+    [SerializeField] private HealthManager healthManager = null;
+    [SerializeField] private AudioSource audioSource = null;
+    [SerializeField] private AudioClip audioClipDeath = null;
     
     public bool enableAttack;
 
     private void Start()
     {
+        spiderMonster = GetComponent<SpiderMonster>();
+        
         healthManager.OnDeath += HealthManager_OnDeath;
         
         enableAttack = false;
@@ -15,7 +21,10 @@ public class Monster : MonoBehaviour
 
     private void HealthManager_OnDeath()
     {
-        Destroy(gameObject);
+        spiderMonster.agent.isStopped = true;
+        audioSource.Stop();
+        AudioSource.PlayClipAtPoint(audioClipDeath, transform.position, 1f);
+        Destroy(gameObject, audioClipDeath.length);
     }
 
     private void OnDestroy()
