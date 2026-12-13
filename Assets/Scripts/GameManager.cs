@@ -20,7 +20,6 @@ public class GameManager : MonoBehaviour
 
     public GameObject testSoundPrefab;
     
-    private List<AudioSource> audioSources = new();
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -32,7 +31,6 @@ public class GameManager : MonoBehaviour
         loadingScreen.FadeOut();
 
         AudioListener.volume = PlayerPrefs.GetFloat("Global Volume");
-        audioSources = FindObjectsByType<AudioSource>(FindObjectsSortMode.None).ToList();
         gunItem = FindFirstObjectByType<GunItem>();
     }
 
@@ -53,7 +51,7 @@ public class GameManager : MonoBehaviour
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;
                 Time.timeScale = 0.0f;
-                audioSources.ForEach(audioSource => audioSource?.Pause());
+                AudioListener.pause = true;
                 gunItem.canShoot = false;
             }
             else
@@ -62,7 +60,7 @@ public class GameManager : MonoBehaviour
                 Cursor.lockState = CursorLockMode.Locked;
                 Cursor.visible = false;
                 Time.timeScale = 1.0f;
-                audioSources.ForEach(audioSource => audioSource?.UnPause());
+                AudioListener.pause = false;
                 gunItem.canShoot = true;
             }
         }
@@ -109,7 +107,7 @@ public class GameManager : MonoBehaviour
         Cursor.visible = true;
         Time.timeScale = 0.0f;
         deathScreen.SetActive(true);
-        audioSources.ForEach(audioSource => audioSource?.Stop());
+        AudioListener.pause = false;
         gunItem.canShoot = false;
     }
 }
