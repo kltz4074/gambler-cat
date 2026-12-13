@@ -1,115 +1,106 @@
-using System.Collections.Generic;
-using System.Linq;
-using NUnit.Framework;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    //UI Element
     public LoadingScreen loadingScreen;
-
     public GameObject settingsPanel;
     public GameObject deathScreen;
-
     public PlayerController playerController;
-    private GunItem gunItem = null;
-
-    private bool sceneLoading;
-
     public GameObject testSoundPrefab;
-    
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+
+    private HealthManager playerHealth;
+    private bool sceneLoading;
+    private bool playerDead;
+    private CursorLockMode gameplayCursorLock;
+    private bool gameplayCursorVisible;
+
+    private void Start()
     {
-        playerController.GetComponent<HealthManager>().OnDeath += OnDeath;
-        
-        sceneLoading = false;
-
+        AudioListener.pause = false;
+        AudioListener.volume = PlayerPrefs.GetFloat(Settings.GlobalVolumeKey, Settings.DefaultGlobalVolume);
+        playerHealth = playerController.GetComponent<HealthManager>();
+        playerHealth.OnDeath += OnDeath;
         loadingScreen.FadeOut();
-
-        AudioListener.volume = PlayerPrefs.GetFloat("Global Volume");
-        gunItem = FindFirstObjectByType<GunItem>();
     }
 
-    private void OnDisable()
+    private void OnDestroy()
     {
-        //playerController.GetComponent<HealthManager>().OnDeath -= OnDeath;
+        if (playerHealth != null)
+            playerHealth.OnDeath -= OnDeath;
     }
 
     private void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Escape))
-        {
-            settingsPanel.SetActive(!settingsPanel.activeSelf);
+        if (sceneLoading || playerDead)
+            return;
 
-            if (settingsPanel.activeSelf)
-            {
-                playerController.canLook = false;
-                Cursor.lockState = CursorLockMode.None;
-                Cursor.visible = true;
-                Time.timeScale = 0.0f;
-                AudioListener.pause = true;
-                gunItem.canShoot = false;
-            }
-            else
-            {
-                playerController.canLook = true;
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
-                Time.timeScale = 1.0f;
-                AudioListener.pause = false;
-                gunItem.canShoot = true;
-            }
-        }
+        if (Input.GetKeyDown(KeyCode.Escape))
+            ToggleSettings();
 
-        //Test sound
-        if (Input.GetKeyDown(KeyCode.L))
-        {
+        if (testSoundPrefab != null && Time.timeScale > 0f && Input.GetKeyDown(KeyCode.L))
             Instantiate(testSoundPrefab, transform.position, Quaternion.identity);
+    }
+
+    private void ToggleSettings()
+    {
+        if (settingsPanel.activeSelf)
+        {
+            settingsPanel.SetActive(false);
+            Time.timeScale = 1f;
+            AudioListener.pause = false;
+            Cursor.lockState = gameplayCursorLock;
+            Cursor.visible = gameplayCursorVisible;
+            return;
         }
+
+        gameplayCursorLock = Cursor.lockState;
+        gameplayCursorVisible = Cursor.visible;
+        ShowMenu(settingsPanel);
+        AudioListener.pause = true;
     }
 
     public void ExitToMenu()
     {
-        if (!sceneLoading)
-        {
-            Debug.Log("Exit to menu.");
-            sceneLoading = true;
-            Time.timeScale = 1.0f;
-            loadingScreen.FadeIn();
-            settingsPanel.SetActive(false);
-        }
+        BeginSceneTransition(0);
     }
-    
+
     public void ReloadScene()
+    {
+        BeginSceneTransition(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    private void BeginSceneTransition(int sceneIndex)
     {
         if (sceneLoading)
             return;
-        
+
         sceneLoading = true;
-        
-        loadingScreen.sceneID = SceneManager.GetActiveScene().buildIndex;
+        Time.timeScale = 0f;
+        settingsPanel.SetActive(false);
+        deathScreen.SetActive(false);
+        loadingScreen.sceneID = sceneIndex;
         loadingScreen.FadeIn();
-        loadingScreen.LoadScene();
-        
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-        Time.timeScale = 1.0f;
     }
 
     private void OnDeath()
     {
+        if (sceneLoading || playerDead)
+            return;
+
+        playerDead = true;
         GlobalCameraShake.StopShake();
-        
-        playerController.canLook = false;
-        gunItem.canShoot = false;
+        settingsPanel.SetActive(false);
+        AudioListener.pause = false;
+        ShowMenu(deathScreen);
+    }
+
+    private void ShowMenu(GameObject panel)
+    {
+        Time.timeScale = 0f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        AudioListener.pause = false;
-        deathScreen.SetActive(true);
-        Time.timeScale = 0.0f;
+        panel.transform.SetAsLastSibling();
+        panel.SetActive(true);
     }
 }

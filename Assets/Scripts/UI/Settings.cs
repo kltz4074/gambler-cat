@@ -7,6 +7,8 @@ using UnityEngine.UI;
 
 public class Settings : MonoBehaviour
 {
+    public const string GlobalVolumeKey = "Global Volume";
+    public const float DefaultGlobalVolume = 1.0f;
 
     public bool isFullscreen;
     public List<Resolution> resolutions;
@@ -22,14 +24,15 @@ public class Settings : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //Full screen by default
-        isFullscreen = true;
-        Screen.fullScreenMode = FullScreenMode.FullScreenWindow;
-
-        //Load global volume from player prefs
-        globalVolume = PlayerPrefs.GetFloat("Global Volume", 1.0f);
-        globalVolumeSlider.value = globalVolume;
+        globalVolume = PlayerPrefs.GetFloat(GlobalVolumeKey, DefaultGlobalVolume);
+        globalVolumeSlider.SetValueWithoutNotify(globalVolume);
         globalVolumeText.text = globalVolume.ToString("F2");
+        AudioListener.volume = globalVolume;
+
+        if (resolutionsDropdown == null)
+            return;
+
+        isFullscreen = Screen.fullScreen;
 
         //Create resolutions array
         resolutions = new List<Resolution>();
@@ -39,7 +42,7 @@ public class Settings : MonoBehaviour
 
         Resolution newResolution = new Resolution();
         newResolution.width = nativeWidth;
-        newResolution.height = nativeWidth;
+        newResolution.height = nativeHeight;
         resolutions.Add(newResolution);
 
         newResolution.width = 1920;
@@ -66,7 +69,7 @@ public class Settings : MonoBehaviour
         globalVolume = globalVolumeSlider.value;
         globalVolumeText.text = globalVolume.ToString("F2");
 
-        PlayerPrefs.SetFloat("Global Volume", globalVolume);
+        PlayerPrefs.SetFloat(GlobalVolumeKey, globalVolume);
 
         AudioListener.volume = globalVolume;
     }

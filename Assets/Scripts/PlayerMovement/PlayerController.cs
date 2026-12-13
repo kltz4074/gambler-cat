@@ -211,6 +211,9 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f)
+            return;
+
         currentMoveInput = moveAction.action.ReadValue<Vector2>();
         currentLookInput = lookAction.action.ReadValue<Vector2>();
 
@@ -236,7 +239,8 @@ public class PlayerController : MonoBehaviour
     #region InputSystem
     private void OnJump(InputAction.CallbackContext context)
     {
-        Jump();
+        if (Time.timeScale > 0f)
+            Jump();
     }
     #endregion
 

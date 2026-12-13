@@ -35,6 +35,9 @@ public class ItemBase : Interactable
 
     void Update()
     {
+        if (Time.timeScale == 0f)
+            return;
+
         if (activateItem == null || activateItem.action == null)
         {
             _isActivated = false;
@@ -50,7 +53,7 @@ public class ItemBase : Interactable
     
     private void OnInputActionPerformed(InputAction.CallbackContext context)
     {
-        if (Grabbed)
+        if (Grabbed && Time.timeScale > 0f)
         {
             OnActivated();
         }
@@ -58,7 +61,7 @@ public class ItemBase : Interactable
     
     private void OnInputActionStarted(InputAction.CallbackContext obj)
     {
-        if (!Grabbed)
+        if (!Grabbed || Time.timeScale == 0f)
             return;
         
         isHolding = true;

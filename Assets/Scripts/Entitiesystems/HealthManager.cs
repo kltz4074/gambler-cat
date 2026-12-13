@@ -26,6 +26,9 @@ public class HealthManager : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
+        if (isDead)
+            return;
+
         currentHealth -= damage;
         OnDamaged?.Invoke(currentHealth, damage);
         TryTriggerDeath();
@@ -33,7 +36,7 @@ public class HealthManager : MonoBehaviour
 
     private void TryTriggerDeath()
     {
-        if (currentHealth >= 0f)
+        if (isDead || currentHealth > 0f)
             return;
         
         isDead = true;
