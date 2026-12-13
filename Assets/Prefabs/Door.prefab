@@ -102,10 +102,8 @@ GameObject:
   - component: {fileID: 114410644769148419}
   - component: {fileID: 4901818519422554517}
   - component: {fileID: 4721902649491657300}
-  - component: {fileID: 6059063818298027294}
-  - component: {fileID: 4387174902832278062}
-  m_Layer: 0
-  m_Name: door (1)
+  m_Layer: 14
+  m_Name: Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -202,40 +200,6 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 0, z: 0.010000001}
   m_TimeToStationary: 0.5
---- !u!95 &6059063818298027294
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2667700754345059421}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 91919541dd8643e4f898fe33c947e46e, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &4387174902832278062
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2667700754345059421}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 89213bbe47b589e4ea453281c552bd05, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
 --- !u!1 &3419907851443307263
 GameObject:
   m_ObjectHideFlags: 0
@@ -335,8 +299,12 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1881303448859854613}
-  m_Layer: 0
-  m_Name: GameObject
+  - component: {fileID: 3408515530293333044}
+  - component: {fileID: 9056937325597689998}
+  - component: {fileID: 4485125906649970027}
+  - component: {fileID: 1802866339793279214}
+  m_Layer: 14
+  m_Name: Door Holder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -358,6 +326,74 @@ Transform:
   - {fileID: 8234602095090066760}
   m_Father: {fileID: 7456615520031500117}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &3408515530293333044
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770143726728497535}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 91919541dd8643e4f898fe33c947e46e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9056937325597689998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770143726728497535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89213bbe47b589e4ea453281c552bd05, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Door
+--- !u!114 &4485125906649970027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770143726728497535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9795e85dee6322429e87beb924f09cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableObject
+  isActive: 0
+--- !u!65 &1802866339793279214
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770143726728497535}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.7, y: 2.0146518, z: 1.1338311}
+  m_Center: {x: 0, y: 1.0743189, z: -0.48984787}
 --- !u!1001 &6985506550867099838
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -420,7 +456,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
       propertyPath: m_Name
-      value: door
+      value: Door
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -429,55 +469,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1881303448859854613}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8409630394989384591}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1212508776141544081}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
 --- !u!4 &7456615520031500117 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
   m_PrefabInstance: {fileID: 6985506550867099838}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &7795987019193400815 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
-  m_PrefabInstance: {fileID: 6985506550867099838}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &8409630394989384591
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7795987019193400815}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 91919541dd8643e4f898fe33c947e46e, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &1212508776141544081
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7795987019193400815}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 89213bbe47b589e4ea453281c552bd05, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
