@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System.Collections;
+using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
@@ -71,7 +72,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField, ShowIf(nameof(canJump))] private InputActionReference jumpAction;
     [SerializeField, ShowIf(nameof(canSprint))] private InputActionReference sprintAction;
     [SerializeField, ShowIf(nameof(canCrouch))] private InputActionReference crouchAction;
-
+    
     [Header("Stamina")]
     [SerializeField] public bool useStamina = true;
     [SerializeField] private StaminaManager staminaManager;
@@ -83,6 +84,12 @@ public class PlayerController : MonoBehaviour
     
     [Header("Audio")]
     [SerializeField] private AudioSource audioSourceFootsteps;
+
+    [Header("Health")] 
+    [SerializeField] private GameObject damagedScreen = null;
+    [SerializeField] private float damagedScreenTime = 0.5f;
+    [SerializeField] private float shakeStrengthOnDamage = 0.5f;
+    [SerializeField] private float shakeDurationOnDamage = 0.5f;
     #endregion
 
     #region Private variables
@@ -126,6 +133,8 @@ public class PlayerController : MonoBehaviour
     private float currentAnimSpeed = 0f;
 
     private readonly Collider[] crouchCheckBuffer = new Collider[4];
+    
+    private HealthManager healthManager = null;
 
     #endregion
     #endregion
@@ -150,6 +159,9 @@ public class PlayerController : MonoBehaviour
         {
             volume.profile.TryGet(out vignette);
         }
+        
+        healthManager = GetComponent<HealthManager>();
+        healthManager.OnDamaged += HealthManager_OnDamaged;
     }
 
     private void Start()
@@ -503,4 +515,17 @@ public class PlayerController : MonoBehaviour
         }
     }
     #endregion
+    
+    private void HealthManager_OnDamaged(float arg1, float arg2)
+    {
+        GlobalCameraShake.Shake(shakeStrengthOnDamage, shakeDurationOnDamage);
+        StartCoroutine(DisplayDamagedScreen());
+    }
+
+    private IEnumerator DisplayDamagedScreen()
+    {
+        damagedScreen.SetActive(true);
+        yield return new WaitForSeconds(damagedScreenTime);
+        damagedScreen.SetActive(false);
+    }
 }

@@ -2327,7 +2327,7 @@ MonoBehaviour:
   angularSpeed: 200
   hasWaitTime: 0
   waitTime: 1
-  damage: 1
+  damage: 10
   hasFollowLimit: 0
   followLimit: 4
   audioSource: {fileID: 2560838907296402333}
@@ -2362,7 +2362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d6a5d04c5eaecc4f8730cb1e21565be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthManager
-  MaxHealth: 20
+  MaxHealth: 200
 --- !u!54 &3947630536921694566
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2412,7 +2412,7 @@ AudioSource:
   Priority: 128
   DopplerLevel: 1
   MinDistance: 1
-  MaxDistance: 500
+  MaxDistance: 100
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -2447,7 +2447,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -2462,7 +2462,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 0.275
       inSlope: 0
       outSlope: 0
       tangentMode: 0
