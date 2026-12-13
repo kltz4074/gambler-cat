@@ -48,6 +48,11 @@ public class SpiderMonster : MonoBehaviour
     private float followCounter;
 
     Coroutine idleCoroutine;
+    
+    [SerializeField] private AudioSource audioSource = null;
+    [SerializeField] private AudioClip audioClipFootStep = null;
+
+    public bool isDead = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -66,10 +71,16 @@ public class SpiderMonster : MonoBehaviour
 
         agent.speed = moveSpeed;
         agent.angularSpeed = angularSpeed;
+        
+        audioSource.clip = audioClipFootStep;
+        audioSource.loop = true;
     }
 
     private void Update()
     {
+        if (isDead)
+            return;
+        
         //Attack on sound
         if (monsterScript.enableAttack)
         {
@@ -158,13 +169,17 @@ public class SpiderMonster : MonoBehaviour
                 }
 
             }
-        }     
-
+        }
+        
+        HandleFootStepsAudio();
     }
 
     //On collision without physics
     private void OnTriggerEnter(Collider other)
     {
+        if (isDead)
+            return;
+        
         //If collider is player
         if (other.CompareTag("Player"))
         {
@@ -197,6 +212,9 @@ public class SpiderMonster : MonoBehaviour
     //While collision without physics
     private void OnTriggerStay(Collider other)
     {
+        if (isDead)
+            return;
+        
         //If collider is player
         if (other.CompareTag("Player"))
         {
@@ -228,6 +246,9 @@ public class SpiderMonster : MonoBehaviour
     //On exiting collider without phyisics
     private void OnTriggerExit(Collider other)
     {
+        if (isDead)
+            return;
+        
         //If collider is player
         if (other.CompareTag("Player"))
         {
@@ -373,5 +394,23 @@ public class SpiderMonster : MonoBehaviour
     public void DealDamageToPlayer()
     {
         playerHealthManager.TakeDamage(damage);
+    }
+    
+    private void HandleFootStepsAudio()
+    {
+        bool isMoving = !agent.isStopped && agent.velocity.magnitude > 0.1f;
+
+        if (isMoving)
+        {
+            audioSource.pitch = (Mathf.Approximately(moveSpeed, runSpeed)) ? 1.3f : 1.0f;
+
+            if (!audioSource.isPlaying)
+                audioSource.Play();
+        }
+        else
+        {
+            if (audioSource.isPlaying)
+                audioSource.Stop();
+        }
     }
 }
