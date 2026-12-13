@@ -16,16 +16,16 @@ public class PopupManager : MonoBehaviour
         if (!doTest)
             return;
         
-        Show("Hello World");
-        Show("Lorem Ipsum ================================================");
+        AddPopUp("Hello World");
+        AddPopUp("Lorem Ipsum ================================================");
     }
 
-    public void Show(string message)
+    public void AddPopUp(string message)
     {
         if (container.childCount >= maxPopups)
             Destroy(container.GetChild(0).gameObject);
 
         PopupText popup = Instantiate(popupPrefab, container);
-        popup.Show(message, timeVisible, fadeTime);
+        popup.InitializePopUp(message, timeVisible, fadeTime);
     }
 }

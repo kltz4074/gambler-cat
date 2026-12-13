@@ -14,7 +14,7 @@ public class PopupText : MonoBehaviour
         group = GetComponent<CanvasGroup>();
     }
 
-    public void Show(string message, float timeVisible, float fadeTime)
+    public void InitializePopUp(string message, float timeVisible, float fadeTime)
     {
         label.text = message;
         group.alpha = 1f;
