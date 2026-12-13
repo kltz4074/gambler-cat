@@ -36,7 +36,7 @@ public class GameManager : MonoBehaviour
 
     private void OnDisable()
     {
-        //playerController.GetComponent<HealthManager>().OnDeath += OnDeath;
+        //playerController.GetComponent<HealthManager>().OnDeath -= OnDeath;
     }
 
     private void Update()
@@ -102,6 +102,8 @@ public class GameManager : MonoBehaviour
 
     private void OnDeath()
     {
+        GlobalCameraShake.StopShake();
+        
         playerController.canLook = false;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;

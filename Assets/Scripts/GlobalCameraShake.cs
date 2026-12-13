@@ -90,4 +90,18 @@ public class GlobalCameraShake : MonoBehaviour
         transform.localPosition = originalPosition;
         shakeCoroutine = null;
     }
+    
+    public static void StopShake()
+    {
+        if (instance == null)
+            return;
+
+        if (instance.shakeCoroutine != null)
+        {
+            instance.StopCoroutine(instance.shakeCoroutine);
+            instance.shakeCoroutine = null;
+        }
+
+        instance.transform.localPosition = instance.originalPosition;
+    }
 }
