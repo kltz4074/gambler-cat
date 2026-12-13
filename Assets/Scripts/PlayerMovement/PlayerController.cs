@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System.Collections;
+using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
@@ -83,8 +84,10 @@ public class PlayerController : MonoBehaviour
     
     [Header("Audio")]
     [SerializeField] private AudioSource audioSourceFootsteps;
-    
-    [Header("Health")]
+
+    [Header("Health")] 
+    [SerializeField] private GameObject damagedScreen = null;
+    [SerializeField] private float damagedScreenTime = 0.5f;
     [SerializeField] private float shakeStrengthOnDamage = 0.5f;
     [SerializeField] private float shakeDurationOnDamage = 0.5f;
     #endregion
@@ -516,5 +519,13 @@ public class PlayerController : MonoBehaviour
     private void HealthManager_OnDamaged(float arg1, float arg2)
     {
         GlobalCameraShake.Shake(shakeStrengthOnDamage, shakeDurationOnDamage);
+        StartCoroutine(DisplayDamagedScreen());
+    }
+
+    private IEnumerator DisplayDamagedScreen()
+    {
+        damagedScreen.SetActive(true);
+        yield return new WaitForSeconds(damagedScreenTime);
+        damagedScreen.SetActive(false);
     }
 }
