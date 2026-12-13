@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7186639762236720714}
   - component: {fileID: 936738027379095978}
   - component: {fileID: 6498291881251400720}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 114410644769148419}
   - component: {fileID: 4901818519422554517}
   - component: {fileID: 4721902649491657300}
-  m_Layer: 14
+  m_Layer: 11
   m_Name: Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -211,7 +211,7 @@ GameObject:
   - component: {fileID: 7442602005407015938}
   - component: {fileID: 6931208502262079851}
   - component: {fileID: 5576119913362141982}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: hz
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -303,9 +303,9 @@ GameObject:
   - component: {fileID: 9056937325597689998}
   - component: {fileID: 4485125906649970027}
   - component: {fileID: 1802866339793279214}
-  m_Layer: 14
+  m_Layer: 11
   m_Name: Door Holder
-  m_TagString: Untagged
+  m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -402,6 +402,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -8733719189789985321, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4036608
@@ -454,13 +458,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6095509827093362082, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: -5474002437554787899, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: -2189097564270906503, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: -665418687985608644, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
       propertyPath: m_Name
       value: Door
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
       propertyPath: m_Layer
-      value: 0
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537282211508189220, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 4680863887859733791, guid: 80b7e9ba745d4bd4daa963840e6c5d10, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

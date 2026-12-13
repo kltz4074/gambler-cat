@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 
 [RequireComponent(typeof(Animator))]
-public class Door : MonoBehaviour
+public class Door : Interactable
 {
     private bool isOpen;
     private Animator animator = null;
@@ -20,6 +20,11 @@ public class Door : MonoBehaviour
         animator = GetComponent<Animator>();
         player = FindFirstObjectByType<PlayerController>();
         interactableScript = GetComponent<InteractableObject>();
+    }
+
+    public override void OnInteract()
+    {
+        interactableScript.isActive = !interactableScript.isActive;
     }
 
     private void Update()
