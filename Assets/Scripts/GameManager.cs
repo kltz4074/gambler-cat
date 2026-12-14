@@ -76,7 +76,7 @@ public class GameManager : MonoBehaviour
             return;
 
         sceneLoading = true;
-        Time.timeScale = 0.01f;
+        Time.timeScale = 1f;
         settingsPanel.SetActive(false);
         deathScreen.SetActive(false);
         loadingScreen.sceneID = sceneIndex;
