@@ -66,6 +66,7 @@ public class GunBullet : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        Debug.Log($"Hit: {other.name}, Layer: {LayerMask.LayerToName(other.gameObject.layer)}");
         if (isFading) 
             return;
 
@@ -85,7 +86,7 @@ public class GunBullet : MonoBehaviour
         if ((enemyMask.value & otherLayer) != 0 && !hitEnemies.Contains(other.gameObject))
         {
             hitEnemies.Add(other.gameObject);
-            other.GetComponentInChildren<HealthManager>()?.TakeDamage(damage);
+            other.GetComponentInParent<HealthManager>()?.TakeDamage(damage);
             if (!isPiercing) 
                 StopBullet();
             

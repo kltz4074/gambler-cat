@@ -413,7 +413,6 @@ public class PlayerController : MonoBehaviour
                 return;
             
             audioSourceFootsteps.Play();
-            Debug.Log("FootSteps Started");
         }
         else
         {
@@ -421,7 +420,6 @@ public class PlayerController : MonoBehaviour
                 return;
             
             audioSourceFootsteps.Stop();
-            Debug.Log("FootSteps Stopped");
         }
     }
 

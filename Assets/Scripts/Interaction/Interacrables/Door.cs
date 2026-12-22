@@ -61,12 +61,10 @@ public class Door : Interactable
 
         if (dot >= 0)
         {
-            Debug.Log("Door opens positive.");
             animator.Play("Door_OpenPositive");
         }
         else
         {
-            Debug.Log("Door opens negative.");
             animator.Play("Door_OpenNegative");
         }
     }
