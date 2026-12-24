@@ -1,9 +1,14 @@
 using UnityEngine;
+using System.Linq;
+using System.Collections;
 
 public class InspectingGunCode : InspectingGunBase
 {
+    private Coroutine colorChanging;
+
     [SerializeField] private CrankLever crankLever = null;
     [SerializeField] private PlayerController player = null;
+    [SerializeField] private Material barMaterial;
     
     protected override void StartInspecting()
     {
@@ -40,5 +45,20 @@ public class InspectingGunCode : InspectingGunBase
     private void CrankLever_OnOnNewAngleAdded(float angle)
     {
         gunData.AddCharge((Mathf.Abs(angle) / 360f) * gunData.chargeRate);
+
+        int currentCharge = gunData.CurrentCharge;
+
+        switch (currentCharge)
+        {
+            case 1: 
+                Debug.Log("white");
+                break;
+            case 3:
+                barMaterial.color = Color.yellow;
+                break;
+            case 6: 
+                Debug.Log("purple");
+                break;
+        }
     }
 }

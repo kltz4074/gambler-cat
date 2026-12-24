@@ -21,7 +21,8 @@ public class GunItemData : ScriptableObject
     
     private int currentCharge = 1;
     private float currentRotationCount = 0;
-    
+
+    public int CurrentCharge => currentCharge;
 
     public void Initialize()
     {

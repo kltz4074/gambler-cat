@@ -72,11 +72,11 @@ AudioSource:
   m_GameObject: {fileID: 1002930356979942819}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 08438bc09bf3cce4c938687680e23c68, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.3
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -120,7 +120,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -514,11 +514,11 @@ AudioSource:
   m_GameObject: {fileID: 2768918538389068693}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 08438bc09bf3cce4c938687680e23c68, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.3
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -562,7 +562,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -782,6 +782,7 @@ MonoBehaviour:
   chargeGunInput: {fileID: -8725319185871572819, guid: 1756886039f52e241b1568cf35a805d4, type: 3}
   crankLever: {fileID: 3184657979115861063}
   player: {fileID: 0}
+  barMaterial: {fileID: 2100000, guid: ff84ba3a18473ae498f11185b9bf691b, type: 2}
 --- !u!1 &5466385805963412179
 GameObject:
   m_ObjectHideFlags: 0
@@ -992,6 +993,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: -6279312094176233085, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ff84ba3a18473ae498f11185b9bf691b, type: 2}
     - target: {fileID: -3257203727394052416, guid: 426eedaa4d34c9f48bfd7a15dc532687, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: -0.0000034150944
