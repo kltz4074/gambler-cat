@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ChargedBulletData_Charge6
   m_EditorClassIdentifier: Assembly-CSharp::ChargedBulletData
   <startingCharge>k__BackingField: 6
-  <damage>k__BackingField: 200
+  <damage>k__BackingField: 6
   <speed>k__BackingField: 100
   <projectileRadiusMultiplier>k__BackingField: 2
   <impactRadiusMultiplier>k__BackingField: 5

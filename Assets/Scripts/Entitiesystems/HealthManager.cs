@@ -6,7 +6,7 @@ public class HealthManager : MonoBehaviour
     public event Action<float, float> OnHealed;
     public event Action<float, float> OnDamaged;
     public event Action OnDeath;
-    
+
     [SerializeField] private float MaxHealth = 20f;
 
     private float currentHealth = 0;
@@ -26,11 +26,13 @@ public class HealthManager : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
-        if (isDead)
+        if (isDead || damage <= 0f)
             return;
 
-        currentHealth -= damage;
+        currentHealth = Mathf.Max(0f, currentHealth - damage);
+
         OnDamaged?.Invoke(currentHealth, damage);
+
         TryTriggerDeath();
     }
 
@@ -38,7 +40,7 @@ public class HealthManager : MonoBehaviour
     {
         if (isDead || currentHealth > 0f)
             return;
-        
+
         isDead = true;
         OnDeath?.Invoke();
     }

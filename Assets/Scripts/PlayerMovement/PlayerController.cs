@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
     [Header("Crouch")]
     [SerializeField, ShowIf(nameof(canCrouch))] private float crouchHeight = 1f;
     [SerializeField, ShowIf(nameof(canCrouch))] private float crouchSmoothSpeed = 12f;
+    [SerializeField] private LayerMask standUpLayer = ~0;
 
     [Header("Camera")]
     [SerializeField] private Camera playerCamera;
@@ -331,44 +332,70 @@ public class PlayerController : MonoBehaviour
 
     private void HandleCrouch()
     {
-        if (!canCrouch) return;
-        bool crouchPressed = crouchAction != null && crouchAction.action.IsPressed();
+        if (!canCrouch)
+            return;
+
+        bool crouchPressed = crouchAction != null &&
+                             crouchAction.action.IsPressed();
 
         if (crouchPressed)
         {
             isCrouching = true;
-            targetCapsuleHeight = crouchHeight;
-            targetCapsuleCenter = new Vector3(standingCenter.x, crouchHeight * 0.5f, standingCenter.z);
         }
-        else if (CanStandUp())
+        else if (isCrouching && CanStandUp())
         {
             isCrouching = false;
-            targetCapsuleHeight = standingHeight;
-            targetCapsuleCenter = standingCenter;
         }
 
-        capsule.height = Mathf.Lerp(capsule.height, targetCapsuleHeight, Time.deltaTime * crouchSmoothSpeed);
-        capsule.center = targetCapsuleCenter;
+        targetCapsuleHeight = isCrouching
+            ? crouchHeight
+            : standingHeight;
+
+        capsule.height = Mathf.Lerp(
+            capsule.height,
+            targetCapsuleHeight,
+            Time.deltaTime * crouchSmoothSpeed
+        );
+
+        // Keep the bottom of the collider in the same position
+        capsule.center = standingCenter + Vector3.up *
+            ((capsule.height - standingHeight) * 0.5f);
     }
 
     private bool CanStandUp()
     {
         float radius = capsule.radius * 0.95f;
-        float halfHeight = standingHeight * 0.5f;
-        Vector3 center = transform.position + Vector3.up * halfHeight;
-        Vector3 point1 = center + Vector3.up * (halfHeight - radius);
-        Vector3 point2 = center - Vector3.up * (halfHeight - radius);
 
-        int hitCount = Physics.OverlapCapsuleNonAlloc(point1, point2, radius, crouchCheckBuffer, ~0, QueryTriggerInteraction.Ignore);
+        Vector3 currentTop = transform.TransformPoint(
+            capsule.center + Vector3.up *
+            (capsule.height * 0.5f - capsule.radius)
+        );
 
-        for (int i = 0; i < hitCount; i++)
+        Vector3 standingTop = transform.TransformPoint(
+            standingCenter + Vector3.up *
+            (standingHeight * 0.5f - capsule.radius)
+        );
+
+        Collider[] hits = Physics.OverlapCapsule(
+            currentTop,
+            standingTop,
+            radius,
+            standUpLayer,
+            QueryTriggerInteraction.Ignore
+        );
+
+        foreach (Collider hit in hits)
         {
-            if (crouchCheckBuffer[i].transform.root == transform) continue;
-            return false; 
+            // Ignore player's own colliders
+            if (hit.attachedRigidbody == rb ||
+                hit.transform.IsChildOf(transform))
+                continue;
+
+            return false;
         }
+
         return true;
     }
-
     private void UpdateAnimator()
     {
         bool moving = currentMoveInput.sqrMagnitude > 0.01f;

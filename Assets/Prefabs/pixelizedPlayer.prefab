@@ -506,7 +506,7 @@ MonoBehaviour:
   groundCheckDistance: 0.1
   groundLayer:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 2049
   crouchHeight: 1
   crouchSmoothSpeed: 12
   playerCamera: {fileID: 7781250480078072211}

@@ -52,6 +52,8 @@ public class SpiderMonster : MonoBehaviour
     [SerializeField] private AudioSource audioSource = null;
     [SerializeField] private AudioClip audioClipFootStep = null;
 
+    [SerializeField] private MonsterHitEffects hitEffects;
+
     public bool isDead = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
